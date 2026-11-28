@@ -855,12 +855,28 @@
     {
       "dateKst": "2026-11-29",
       "state": "provisional",
-      "count": 0,
-      "maxMagnitude": null,
-      "averageMagnitude": null,
-      "medianMagnitude": null,
-      "medianDepthKm": null,
-      "eventIds": []
+      "count": 15,
+      "maxMagnitude": 5.5,
+      "averageMagnitude": 4.71,
+      "medianMagnitude": 4.5,
+      "medianDepthKm": 12.8,
+      "eventIds": [
+        "us6000ue4l",
+        "us6000ue4n",
+        "us6000ue4w",
+        "ci41581136",
+        "us6000ue52",
+        "us6000ue5a",
+        "us6000ue5j",
+        "us6000ue6i",
+        "us6000ue69",
+        "ci41581512",
+        "us6000ue6n",
+        "us6000ue6v",
+        "us6000ue72",
+        "us6000ue76",
+        "us6000ue77"
+      ]
     }
   ]
 }
