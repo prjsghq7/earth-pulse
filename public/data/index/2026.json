@@ -182563,7 +182563,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-29T15:33:52.040Z",
-      "month": "2026-11"
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000uec7",
@@ -182578,6 +182581,54 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-29T17:21:46.040Z",
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "us6000ueci",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-29T19:32:42.642Z",
+      "magnitude": 4.6,
+      "magnitudeType": "mb",
+      "place": "5 km SSW of Bayano, Panama",
+      "depthKm": 10,
+      "longitude": -80.3943,
+      "latitude": 7.5906,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-29T19:56:45.040Z",
+      "month": "2026-11"
+    },
+    {
+      "id": "us6000uecw",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-29T20:29:07.811Z",
+      "magnitude": 5.2,
+      "magnitudeType": "mww",
+      "place": "173 km NW of Sola, Vanuatu",
+      "depthKm": 10,
+      "longitude": 166.345,
+      "latitude": -12.8423,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-29T20:46:56.040Z",
+      "month": "2026-11"
+    },
+    {
+      "id": "us6000ued7",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-29T21:48:19.654Z",
+      "magnitude": 4.9,
+      "magnitudeType": "mb",
+      "place": "105 km ENE of Georgetown, Saint Helena",
+      "depthKm": 10,
+      "longitude": -13.484,
+      "latitude": -7.7016,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-29T22:03:04.040Z",
       "month": "2026-11"
     }
   ]
