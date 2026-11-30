@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "month": "2026-12",
+  "timezone": "Asia/Seoul",
+  "minMagnitude": 4,
+  "records": [
+    {
+      "dateKst": "2026-12-01",
+      "state": "provisional",
+      "count": 17,
+      "maxMagnitude": 5.2,
+      "averageMagnitude": 4.43,
+      "medianMagnitude": 4.4,
+      "medianDepthKm": 9.1,
+      "eventIds": [
+        "us6000ueit",
+        "aka2026xsgbcx",
+        "aka2026xsgevk",
+        "us6000ueix",
+        "us6000uej0",
+        "aka2026xshfgw",
+        "nn00927657",
+        "us6000uekg",
+        "aka2026xsmlap",
+        "aka2026xsnslo",
+        "aka2026xsnuop",
+        "us6000ueky",
+        "aka2026xsoptq",
+        "aka2026xsosfy",
+        "aka2026xsppcv",
+        "us6000ueli",
+        "us6000uemg"
+      ]
+    }
+  ]
+}

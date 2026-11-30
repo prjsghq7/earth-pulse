@@ -182587,6 +182587,21 @@
       "rmsSeconds": null
     },
     {
+      "id": "us6000ued3",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-29T17:12:54.287Z",
+      "magnitude": 4.6,
+      "magnitudeType": "mb",
+      "place": "south of the Kermadec Islands",
+      "depthKm": 35.126,
+      "longitude": -178.9572,
+      "latitude": -33.8321,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T18:43:10.040Z",
+      "month": "2026-11"
+    },
+    {
       "id": "us6000ueci",
       "dateKst": "2026-11-30",
       "timeUtc": "2026-11-29T19:32:42.642Z",
@@ -182635,7 +182650,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-30T04:01:26.040Z",
-      "month": "2026-11"
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000uedw",
@@ -182650,7 +182668,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-30T02:27:30.040Z",
-      "month": "2026-11"
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000uee1",
@@ -182665,7 +182686,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-30T05:00:46.040Z",
-      "month": "2026-11"
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000uee5",
@@ -182679,7 +182703,7 @@
       "latitude": 51.7693,
       "status": "reviewed",
       "tsunami": true,
-      "updatedUtc": "2026-11-30T07:34:18.602Z",
+      "updatedUtc": "2026-11-30T22:15:15.654Z",
       "month": "2026-11"
     },
     {
@@ -182695,6 +182719,24 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-30T05:18:57.733Z",
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "aka2026xrhvwc",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T03:16:45.696Z",
+      "magnitude": 5.1,
+      "magnitudeType": "ml",
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "depthKm": 9.3,
+      "longitude": 177.404,
+      "latitude": 51.856,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T20:45:39.638Z",
       "month": "2026-11"
     },
     {
@@ -182710,7 +182752,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-30T05:26:41.956Z",
-      "month": "2026-11"
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000ueej",
@@ -182725,7 +182770,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-30T04:32:39.040Z",
-      "month": "2026-11"
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000ueek",
@@ -182740,6 +182788,24 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-30T04:44:20.040Z",
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "aka2026xrijcw",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T03:32:03.311Z",
+      "magnitude": 4.4,
+      "magnitudeType": "ml",
+      "place": "283 km ESE of Attu Station, Alaska",
+      "depthKm": 3.7,
+      "longitude": 177.063,
+      "latitude": 51.913,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T20:47:52.096Z",
       "month": "2026-11"
     },
     {
@@ -182755,6 +182821,39 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-30T05:41:12.379Z",
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "aka2026xriqeb",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T03:39:44.326Z",
+      "magnitude": 4.6,
+      "magnitudeType": "ml",
+      "place": "273 km ESE of Attu Station, Alaska",
+      "depthKm": 17.6,
+      "longitude": 176.713,
+      "latitude": 51.688,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T20:54:06.147Z",
+      "month": "2026-11"
+    },
+    {
+      "id": "aka2026xriqwi",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T03:40:59.469Z",
+      "magnitude": 4.5,
+      "magnitudeType": "ml",
+      "place": "299 km ESE of Attu Station, Alaska",
+      "depthKm": 1.5,
+      "longitude": 177.13,
+      "latitude": 51.662,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T20:56:17.200Z",
       "month": "2026-11"
     },
     {
@@ -182770,7 +182869,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-30T05:01:27.040Z",
-      "month": "2026-11"
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000uees",
@@ -182785,7 +182887,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-30T05:53:44.040Z",
-      "month": "2026-11"
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "aka2026xrjakc",
@@ -182800,7 +182905,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-30T04:40:32.015Z",
-      "month": "2026-11"
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000ueew",
@@ -182815,7 +182923,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-30T06:00:15.040Z",
-      "month": "2026-11"
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000uefi",
@@ -182830,6 +182941,69 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-30T06:04:11.040Z",
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "aka2026xrjleq",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T04:04:25.539Z",
+      "magnitude": 4.2,
+      "magnitudeType": "ml",
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "depthKm": 2.4,
+      "longitude": 177.365,
+      "latitude": 51.905,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T21:01:01.856Z",
+      "month": "2026-11"
+    },
+    {
+      "id": "aka2026xrjpti",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T04:09:43.658Z",
+      "magnitude": 4.3,
+      "magnitudeType": "ml",
+      "place": "292 km ESE of Attu Station, Alaska",
+      "depthKm": 7,
+      "longitude": 177.169,
+      "latitude": 51.854,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T21:05:24.157Z",
+      "month": "2026-11"
+    },
+    {
+      "id": "aka2026xrjxuh",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T04:18:50.539Z",
+      "magnitude": 4.2,
+      "magnitudeType": "ml",
+      "place": "288 km ESE of Attu Station, Alaska",
+      "depthKm": 7.7,
+      "longitude": 177.137,
+      "latitude": 51.899,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T21:07:35.786Z",
+      "month": "2026-11"
+    },
+    {
+      "id": "aka2026xrjypf",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T04:19:53.296Z",
+      "magnitude": 4.4,
+      "magnitudeType": "ml",
+      "place": "271 km ESE of Attu Station, Alaska",
+      "depthKm": 3.9,
+      "longitude": 176.972,
+      "latitude": 52.081,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T21:08:44.198Z",
       "month": "2026-11"
     },
     {
@@ -182845,7 +183019,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-30T06:27:16.040Z",
-      "month": "2026-11"
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000uefq",
@@ -182859,7 +183036,7 @@
       "latitude": 51.5253,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-11-30T06:33:07.040Z",
+      "updatedUtc": "2026-11-30T21:13:11.212Z",
       "month": "2026-11"
     },
     {
@@ -182875,7 +183052,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-30T06:42:22.040Z",
-      "month": "2026-11"
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000ueey",
@@ -182890,7 +183070,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-30T05:29:27.677Z",
-      "month": "2026-11"
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "aka2026xrkpep",
@@ -182905,7 +183088,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-30T05:33:53.488Z",
-      "month": "2026-11"
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "aka2026xrlces",
@@ -182920,7 +183106,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-30T05:35:53.016Z",
-      "month": "2026-11"
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000uef2",
@@ -182935,6 +183124,39 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-30T05:44:25.964Z",
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "aka2026xrlfkv",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T04:57:45.202Z",
+      "magnitude": 4.4,
+      "magnitudeType": "ml",
+      "place": "280 km ESE of Attu Station, Alaska",
+      "depthKm": 9.4,
+      "longitude": 176.889,
+      "latitude": 51.759,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T21:17:04.113Z",
+      "month": "2026-11"
+    },
+    {
+      "id": "us6000uef9",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T05:04:36.701Z",
+      "magnitude": 4.2,
+      "magnitudeType": "mb",
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "depthKm": 10,
+      "longitude": 177.2345,
+      "latitude": 51.5867,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T14:27:36.040Z",
       "month": "2026-11"
     },
     {
@@ -182953,6 +183175,21 @@
       "month": "2026-11"
     },
     {
+      "id": "aka2026xrlpou",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T05:09:27.791Z",
+      "magnitude": 4,
+      "magnitudeType": "ml",
+      "place": "295 km ESE of Attu Station, Alaska",
+      "depthKm": 1.1,
+      "longitude": 176.997,
+      "latitude": 51.582,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T21:19:19.585Z",
+      "month": "2026-11"
+    },
+    {
       "id": "aka2026xrlrzq",
       "dateKst": "2026-11-30",
       "timeUtc": "2026-11-30T05:12:54.435Z",
@@ -182965,6 +183202,24 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-30T05:55:14.460Z",
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "aka2026xrlvbs",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T05:15:48.086Z",
+      "magnitude": 4.1,
+      "magnitudeType": "ml",
+      "place": "278 km ESE of Attu Station, Alaska",
+      "depthKm": 6,
+      "longitude": 176.946,
+      "latitude": 51.854,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T21:35:58.457Z",
       "month": "2026-11"
     },
     {
@@ -182980,7 +183235,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-30T07:26:14.644Z",
-      "month": "2026-11"
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000uefc",
@@ -182995,7 +183253,10 @@
       "status": "reviewed",
       "tsunami": true,
       "updatedUtc": "2026-11-30T07:32:01.640Z",
-      "month": "2026-11"
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "aka2026xrmwhp",
@@ -183010,7 +183271,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-30T07:00:26.783Z",
-      "month": "2026-11"
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "aka2026xrnbcn",
@@ -183025,6 +183289,24 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-30T06:54:00.067Z",
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "aka2026xrnhwh",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T05:59:58.291Z",
+      "magnitude": 4,
+      "magnitudeType": "ml",
+      "place": "263 km ESE of Attu Station, Alaska",
+      "depthKm": 6.3,
+      "longitude": 176.624,
+      "latitude": 51.761,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T21:46:45.324Z",
       "month": "2026-11"
     },
     {
@@ -183040,6 +183322,54 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-30T06:51:50.444Z",
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "aka2026xrnofu",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T06:07:52.962Z",
+      "magnitude": 4,
+      "magnitudeType": "ml",
+      "place": "281 km ESE of Attu Station, Alaska",
+      "depthKm": 1.2,
+      "longitude": 177.01,
+      "latitude": 51.884,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T21:53:34.572Z",
+      "month": "2026-11"
+    },
+    {
+      "id": "aka2026xrnucs",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T06:14:39.971Z",
+      "magnitude": 4,
+      "magnitudeType": "ml",
+      "place": "298 km ESE of Attu Station, Alaska",
+      "depthKm": 12,
+      "longitude": 177.109,
+      "latitude": 51.666,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T21:55:59.991Z",
+      "month": "2026-11"
+    },
+    {
+      "id": "aka2026xrnvww",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T06:16:42.827Z",
+      "magnitude": 4.2,
+      "magnitudeType": "ml",
+      "place": "270 km ESE of Attu Station, Alaska",
+      "depthKm": 3.6,
+      "longitude": 177.006,
+      "latitude": 52.155,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T21:59:28.470Z",
       "month": "2026-11"
     },
     {
@@ -183058,6 +183388,21 @@
       "month": "2026-11"
     },
     {
+      "id": "us6000uefx",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T06:21:43.969Z",
+      "magnitude": 4.3,
+      "magnitudeType": "mb",
+      "place": "283 km ESE of Attu Station, Alaska",
+      "depthKm": 10,
+      "longitude": 176.98,
+      "latitude": 51.793,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T09:36:16.040Z",
+      "month": "2026-11"
+    },
+    {
       "id": "us6000uefv",
       "dateKst": "2026-11-30",
       "timeUtc": "2026-11-30T06:25:01.146Z",
@@ -183070,6 +183415,39 @@
       "status": "reviewed",
       "tsunami": true,
       "updatedUtc": "2026-11-30T06:47:37.945Z",
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "aka2026xronyt",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T06:37:29.103Z",
+      "magnitude": 4.4,
+      "magnitudeType": "ml",
+      "place": "280 km ESE of Attu Station, Alaska",
+      "depthKm": 8.8,
+      "longitude": 176.925,
+      "latitude": 51.796,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T22:02:44.913Z",
+      "month": "2026-11"
+    },
+    {
+      "id": "aka2026xroudd",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T06:44:38.851Z",
+      "magnitude": 4.2,
+      "magnitudeType": "ml",
+      "place": "251 km ESE of Attu Station, Alaska",
+      "depthKm": 2.5,
+      "longitude": 176.589,
+      "latitude": 51.96,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T22:08:43.418Z",
       "month": "2026-11"
     },
     {
@@ -183084,7 +183462,22 @@
       "latitude": 52.178,
       "status": "reviewed",
       "tsunami": true,
-      "updatedUtc": "2026-11-30T07:19:32.627Z",
+      "updatedUtc": "2026-11-30T08:57:14.926Z",
+      "month": "2026-11"
+    },
+    {
+      "id": "aka2026xrpdmn",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T06:55:31.535Z",
+      "magnitude": 4.4,
+      "magnitudeType": "ml",
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "depthKm": 8.8,
+      "longitude": 177.453,
+      "latitude": 51.863,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T08:48:14.263Z",
       "month": "2026-11"
     },
     {
@@ -183100,7 +183493,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-30T07:27:41.350Z",
-      "month": "2026-11"
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "aka2026xrpnvm",
@@ -183118,6 +183514,36 @@
       "month": "2026-11"
     },
     {
+      "id": "us6000uegb",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T07:07:25.195Z",
+      "magnitude": 4.5,
+      "magnitudeType": "mb",
+      "place": "276 km ESE of Attu Station, Alaska",
+      "depthKm": 10,
+      "longitude": 176.9697,
+      "latitude": 51.932,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T22:14:17.858Z",
+      "month": "2026-11"
+    },
+    {
+      "id": "aka2026xrposx",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T07:08:26.257Z",
+      "magnitude": 4.3,
+      "magnitudeType": "ml",
+      "place": "274 km ESE of Attu Station, Alaska",
+      "depthKm": 10.5,
+      "longitude": 176.901,
+      "latitude": 51.9,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T22:17:52.131Z",
+      "month": "2026-11"
+    },
+    {
       "id": "us6000uegc",
       "dateKst": "2026-11-30",
       "timeUtc": "2026-11-30T07:12:25.239Z",
@@ -183130,7 +183556,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-30T07:32:03.040Z",
-      "month": "2026-11"
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "aka2026xrpueh",
@@ -183145,6 +183574,39 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-11-30T07:36:07.123Z",
+      "month": "2026-11",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "aka2026xrqqno",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T07:40:24.805Z",
+      "magnitude": 4.2,
+      "magnitudeType": "ml",
+      "place": "275 km ESE of Attu Station, Alaska",
+      "depthKm": 3.6,
+      "longitude": 176.912,
+      "latitude": 51.879,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T08:18:49.065Z",
+      "month": "2026-11"
+    },
+    {
+      "id": "us6000uegn",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T07:45:42.833Z",
+      "magnitude": 4.6,
+      "magnitudeType": "mb",
+      "place": "274 km ESE of Attu Station, Alaska",
+      "depthKm": 10,
+      "longitude": 176.9512,
+      "latitude": 51.9558,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T08:04:18.040Z",
       "month": "2026-11"
     },
     {
@@ -183161,6 +183623,441 @@
       "tsunami": false,
       "updatedUtc": "2026-11-30T07:58:49.136Z",
       "month": "2026-11"
+    },
+    {
+      "id": "us6000uegm",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T07:49:00.239Z",
+      "magnitude": 4.6,
+      "magnitudeType": "mwr",
+      "place": "64 km NNW of Arthurs Point, New Zealand",
+      "depthKm": 10,
+      "longitude": 168.2714,
+      "latitude": -44.4711,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T11:08:01.536Z",
+      "month": "2026-11"
+    },
+    {
+      "id": "aka2026xrsbpi",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T08:23:14.687Z",
+      "magnitude": 4,
+      "magnitudeType": "ml",
+      "place": "299 km ESE of Attu Station, Alaska",
+      "depthKm": 10.6,
+      "longitude": 177.279,
+      "latitude": 51.865,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T09:40:02.395Z",
+      "month": "2026-11"
+    },
+    {
+      "id": "us6000uehf",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T10:32:20.269Z",
+      "magnitude": 5,
+      "magnitudeType": "mb",
+      "place": "63 km NNE of Isangel, Vanuatu",
+      "depthKm": 294.788,
+      "longitude": 169.5922,
+      "latitude": -19.0523,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T10:55:21.040Z",
+      "month": "2026-11"
+    },
+    {
+      "id": "us6000uehk",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T10:33:59.363Z",
+      "magnitude": 5.3,
+      "magnitudeType": "mb",
+      "place": "northern Mid-Atlantic Ridge",
+      "depthKm": 10,
+      "longitude": -46.3452,
+      "latitude": 23.8036,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T10:51:07.040Z",
+      "month": "2026-11"
+    },
+    {
+      "id": "aka2026xrwlld",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T10:34:31.955Z",
+      "magnitude": 4.6,
+      "magnitudeType": "ml",
+      "place": "289 km ESE of Attu Station, Alaska",
+      "depthKm": 9.3,
+      "longitude": 177.013,
+      "latitude": 51.727,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T18:57:55.609Z",
+      "month": "2026-11"
+    },
+    {
+      "id": "aka2026xrwxfr",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T10:47:53.651Z",
+      "magnitude": 4.4,
+      "magnitudeType": "ml",
+      "place": "239 km SE of Attu Station, Alaska",
+      "depthKm": 3.2,
+      "longitude": 176.12,
+      "latitude": 51.669,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T19:02:10.817Z",
+      "month": "2026-11"
+    },
+    {
+      "id": "aka2026xrxaje",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T10:51:43.474Z",
+      "magnitude": 4.4,
+      "magnitudeType": "ml",
+      "place": "276 km ESE of Attu Station, Alaska",
+      "depthKm": 16,
+      "longitude": 176.908,
+      "latitude": 51.855,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T19:04:43.136Z",
+      "month": "2026-11"
+    },
+    {
+      "id": "us6000uehy",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T12:53:16.359Z",
+      "magnitude": 5.2,
+      "magnitudeType": "mb",
+      "place": "261 km ESE of Attu Station, Alaska",
+      "depthKm": 10,
+      "longitude": 176.5827,
+      "latitude": 51.7523,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T15:01:45.612Z",
+      "month": "2026-11"
+    },
+    {
+      "id": "us6000uei0",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T13:00:00.599Z",
+      "magnitude": 5,
+      "magnitudeType": "mb",
+      "place": "275 km ESE of Attu Station, Alaska",
+      "depthKm": 10,
+      "longitude": 177.0991,
+      "latitude": 52.1757,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T15:05:51.475Z",
+      "month": "2026-11"
+    },
+    {
+      "id": "us6000uei5",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T13:11:52.859Z",
+      "magnitude": 4.5,
+      "magnitudeType": "mb",
+      "place": "273 km ESE of Attu Station, Alaska",
+      "depthKm": 10,
+      "longitude": 176.7548,
+      "latitude": 51.7199,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T19:08:52.476Z",
+      "month": "2026-11"
+    },
+    {
+      "id": "us6000uei4",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T13:36:01.024Z",
+      "magnitude": 6.8,
+      "magnitudeType": "mww",
+      "place": "4 km ESE of Nueva Palestina, Mexico",
+      "depthKm": 138.61,
+      "longitude": -93.598,
+      "latitude": 16.475,
+      "status": "reviewed",
+      "tsunami": true,
+      "updatedUtc": "2026-11-30T22:08:39.857Z",
+      "month": "2026-11"
+    },
+    {
+      "id": "aka2026xsdlix",
+      "dateKst": "2026-11-30",
+      "timeUtc": "2026-11-30T14:04:20.567Z",
+      "magnitude": 4.1,
+      "magnitudeType": "ml",
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "depthKm": 10.5,
+      "longitude": 177.252,
+      "latitude": 51.772,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T19:16:00.738Z",
+      "month": "2026-11"
+    },
+    {
+      "id": "us6000ueit",
+      "dateKst": "2026-12-01",
+      "timeUtc": "2026-11-30T15:16:41.751Z",
+      "magnitude": 4.7,
+      "magnitudeType": "mb",
+      "place": "22 km NE of El Bolsón, Argentina",
+      "depthKm": 211.722,
+      "longitude": -71.3646,
+      "latitude": -41.7984,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T16:02:08.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "aka2026xsgbcx",
+      "dateKst": "2026-12-01",
+      "timeUtc": "2026-11-30T15:22:30.861Z",
+      "magnitude": 4.1,
+      "magnitudeType": "ml",
+      "place": "284 km ESE of Attu Station, Alaska",
+      "depthKm": 5.9,
+      "longitude": 177.051,
+      "latitude": 51.876,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T19:33:20.921Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "aka2026xsgevk",
+      "dateKst": "2026-12-01",
+      "timeUtc": "2026-11-30T15:26:47.683Z",
+      "magnitude": 4.3,
+      "magnitudeType": "ml",
+      "place": "283 km ESE of Attu Station, Alaska",
+      "depthKm": 10.2,
+      "longitude": 176.962,
+      "latitude": 51.77,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T19:37:25.880Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000ueix",
+      "dateKst": "2026-12-01",
+      "timeUtc": "2026-11-30T15:30:43.915Z",
+      "magnitude": 4.5,
+      "magnitudeType": "mb",
+      "place": "287 km ESE of Attu Station, Alaska",
+      "depthKm": 10,
+      "longitude": 176.8794,
+      "latitude": 51.5997,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T19:39:29.749Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000uej0",
+      "dateKst": "2026-12-01",
+      "timeUtc": "2026-11-30T15:50:25.277Z",
+      "magnitude": 4.7,
+      "magnitudeType": "mb",
+      "place": "26 km WSW of Tiquisate, Guatemala",
+      "depthKm": 83.91,
+      "longitude": -91.5825,
+      "latitude": 14.1818,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T21:50:58.442Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "aka2026xshfgw",
+      "dateKst": "2026-12-01",
+      "timeUtc": "2026-11-30T15:57:17.249Z",
+      "magnitude": 4.4,
+      "magnitudeType": "ml",
+      "place": "288 km ESE of Attu Station, Alaska",
+      "depthKm": 6.1,
+      "longitude": 177.042,
+      "latitude": 51.788,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T19:58:31.076Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "nn00927657",
+      "dateKst": "2026-12-01",
+      "timeUtc": "2026-11-30T18:01:30.621Z",
+      "magnitude": 4.44,
+      "magnitudeType": "mwr",
+      "place": "18 km SE of Silver Springs, Nevada",
+      "depthKm": 6,
+      "longitude": -119.07,
+      "latitude": 39.2964,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T22:25:13.000Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000uekg",
+      "dateKst": "2026-12-01",
+      "timeUtc": "2026-11-30T18:16:07.254Z",
+      "magnitude": 4.4,
+      "magnitudeType": "mb",
+      "place": "51 km SSE of Jurm, Afghanistan",
+      "depthKm": 138.65,
+      "longitude": 71.002,
+      "latitude": 36.4207,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T18:33:06.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "aka2026xsmlap",
+      "dateKst": "2026-12-01",
+      "timeUtc": "2026-11-30T18:33:50.284Z",
+      "magnitude": 4.2,
+      "magnitudeType": "ml",
+      "place": "274 km ESE of Attu Station, Alaska",
+      "depthKm": 0.6,
+      "longitude": 176.881,
+      "latitude": 51.859,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T20:04:47.211Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "aka2026xsnslo",
+      "dateKst": "2026-12-01",
+      "timeUtc": "2026-11-30T19:12:27.795Z",
+      "magnitude": 4.1,
+      "magnitudeType": "ml",
+      "place": "274 km ESE of Attu Station, Alaska",
+      "depthKm": 1.5,
+      "longitude": 176.854,
+      "latitude": 51.828,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T20:17:18.607Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "aka2026xsnuop",
+      "dateKst": "2026-12-01",
+      "timeUtc": "2026-11-30T19:14:50.258Z",
+      "magnitude": 4,
+      "magnitudeType": "ml",
+      "place": "294 km ESE of Attu Station, Alaska",
+      "depthKm": 5.9,
+      "longitude": 177.143,
+      "latitude": 51.792,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T20:15:17.170Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000ueky",
+      "dateKst": "2026-12-01",
+      "timeUtc": "2026-11-30T19:17:38.723Z",
+      "magnitude": 4.7,
+      "magnitudeType": "mb",
+      "place": "273 km ESE of Attu Station, Alaska",
+      "depthKm": 10,
+      "longitude": 176.7162,
+      "latitude": 51.6823,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T20:08:57.421Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "aka2026xsoptq",
+      "dateKst": "2026-12-01",
+      "timeUtc": "2026-11-30T19:39:20.230Z",
+      "magnitude": 4.2,
+      "magnitudeType": "ml",
+      "place": "284 km ESE of Attu Station, Alaska",
+      "depthKm": 8.4,
+      "longitude": 176.929,
+      "latitude": 51.721,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T20:21:24.291Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "aka2026xsosfy",
+      "dateKst": "2026-12-01",
+      "timeUtc": "2026-11-30T19:42:08.969Z",
+      "magnitude": 4.1,
+      "magnitudeType": "ml",
+      "place": "292 km ESE of Attu Station, Alaska",
+      "depthKm": 8.9,
+      "longitude": 177.045,
+      "latitude": 51.707,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T20:07:22.444Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "aka2026xsppcv",
+      "dateKst": "2026-12-01",
+      "timeUtc": "2026-11-30T20:08:18.656Z",
+      "magnitude": 4.3,
+      "magnitudeType": "ml",
+      "place": "299 km ESE of Attu Station, Alaska",
+      "depthKm": 9.1,
+      "longitude": 177.016,
+      "latitude": 51.536,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T20:26:09.827Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000ueli",
+      "dateKst": "2026-12-01",
+      "timeUtc": "2026-11-30T20:24:18.219Z",
+      "magnitude": 5.2,
+      "magnitudeType": "mww",
+      "place": "269 km ESE of Attu Station, Alaska",
+      "depthKm": 10,
+      "longitude": 176.6398,
+      "latitude": 51.668,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T21:29:02.001Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000uemg",
+      "dateKst": "2026-12-01",
+      "timeUtc": "2026-11-30T21:52:35.625Z",
+      "magnitude": 5,
+      "magnitudeType": "mb",
+      "place": "South Sandwich Islands region",
+      "depthKm": 105.418,
+      "longitude": -26.1739,
+      "latitude": -58.2301,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-11-30T22:06:28.040Z",
+      "month": "2026-12"
     }
   ]
 }
