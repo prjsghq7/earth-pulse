@@ -6,12 +6,12 @@
   "records": [
     {
       "dateKst": "2026-12-01",
-      "state": "provisional",
-      "count": 17,
+      "state": "final",
+      "count": 34,
       "maxMagnitude": 5.2,
-      "averageMagnitude": 4.43,
+      "averageMagnitude": 4.44,
       "medianMagnitude": 4.4,
-      "medianDepthKm": 9.1,
+      "medianDepthKm": 10,
       "eventIds": [
         "us6000ueit",
         "aka2026xsgbcx",
@@ -29,8 +29,35 @@
         "aka2026xsosfy",
         "aka2026xsppcv",
         "us6000ueli",
-        "us6000uemg"
+        "us6000uemg",
+        "us6000ueny",
+        "us6000uep7",
+        "us6000uepe",
+        "aka2026xszswh",
+        "us6000uepy",
+        "us6000ueqh",
+        "us6000ueqc",
+        "aka2026xtdjdi",
+        "aka2026xtdkgy",
+        "us6000ueqp",
+        "aka2026xtijxu",
+        "us6000ues2",
+        "us6000ues7",
+        "us6000uesn",
+        "us6000uesx",
+        "us6000uetn",
+        "us6000uetj"
       ]
+    },
+    {
+      "dateKst": "2026-12-02",
+      "state": "provisional",
+      "count": 0,
+      "maxMagnitude": null,
+      "averageMagnitude": null,
+      "medianMagnitude": null,
+      "medianDepthKm": null,
+      "eventIds": []
     }
   ]
 }
