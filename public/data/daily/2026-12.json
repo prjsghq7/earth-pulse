@@ -121,13 +121,14 @@
     },
     {
       "dateKst": "2026-12-04",
-      "state": "provisional",
-      "count": 18,
+      "state": "final",
+      "count": 23,
       "maxMagnitude": 5.4,
-      "averageMagnitude": 4.51,
+      "averageMagnitude": 4.53,
       "medianMagnitude": 4.4,
-      "medianDepthKm": 11.3,
+      "medianDepthKm": 10,
       "eventIds": [
+        "us6000ufe2",
         "aka2026xxuxis",
         "us6000ufbf",
         "us6000ufbh",
@@ -144,8 +145,26 @@
         "us6000ufin",
         "us6000ufj9",
         "us6000ufjc",
+        "aka2026xystan",
+        "aka2026xyuxdu",
         "us6000ufka",
-        "us6000ufl5"
+        "us6000ufl5",
+        "us6000ufli",
+        "us6000uflx"
+      ]
+    },
+    {
+      "dateKst": "2026-12-05",
+      "state": "provisional",
+      "count": 3,
+      "maxMagnitude": 5,
+      "averageMagnitude": 4.53,
+      "medianMagnitude": 4.4,
+      "medianDepthKm": 35,
+      "eventIds": [
+        "us6000ufpv",
+        "us6000ufpy",
+        "us6000ufq1"
       ]
     }
   ]
