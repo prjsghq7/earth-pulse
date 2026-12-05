@@ -156,15 +156,16 @@
     {
       "dateKst": "2026-12-05",
       "state": "provisional",
-      "count": 3,
-      "maxMagnitude": 5,
-      "averageMagnitude": 4.53,
-      "medianMagnitude": 4.4,
-      "medianDepthKm": 35,
+      "count": 4,
+      "maxMagnitude": 6.4,
+      "averageMagnitude": 5,
+      "medianMagnitude": 4.7,
+      "medianDepthKm": 154.4,
       "eventIds": [
         "us6000ufpv",
         "us6000ufpy",
-        "us6000ufq1"
+        "us6000ufq1",
+        "us6000ufsm"
       ]
     }
   ]

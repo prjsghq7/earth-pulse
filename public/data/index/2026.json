@@ -185473,7 +185473,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-04T18:27:06.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000ufpy",
@@ -185488,7 +185491,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-04T18:50:25.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000ufq1",
@@ -185503,6 +185509,24 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-04T19:24:34.040Z",
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "us6000ufsm",
+      "dateKst": "2026-12-05",
+      "timeUtc": "2026-12-04T22:15:57.478Z",
+      "magnitude": 6.4,
+      "magnitudeType": "mww",
+      "place": "Fiji region",
+      "depthKm": 575.302,
+      "longitude": -179.5892,
+      "latitude": -21.9251,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-05T00:23:24.654Z",
       "month": "2026-12"
     }
   ]

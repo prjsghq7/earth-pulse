@@ -3027,6 +3027,34 @@
       "azimuthalGap": 113,
       "rmsSeconds": 0.62,
       "qualityCheckedAt": "2026-12-04T20:42:56.989Z"
+    },
+    {
+      "id": "us6000ufsm",
+      "magnitude": 6.4,
+      "magnitudeType": "mww",
+      "place": "Fiji region",
+      "timeUtc": "2026-12-04T22:15:57.478Z",
+      "dateKst": "2026-12-05",
+      "timeKst": "07:15:57",
+      "updatedUtc": "2026-12-05T00:23:24.654Z",
+      "longitude": -179.5892,
+      "latitude": -21.9251,
+      "depthKm": 575.302,
+      "status": "reviewed",
+      "tsunami": false,
+      "alert": "green",
+      "felt": null,
+      "cdi": null,
+      "mmi": 2.115,
+      "significance": 630,
+      "network": "us",
+      "code": "6000ufsm",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm",
+      "detailUrl": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ufsm&format=geojson",
+      "stationCount": 81,
+      "azimuthalGap": 23,
+      "rmsSeconds": 0.83,
+      "qualityCheckedAt": "2026-12-05T02:52:31.794Z"
     }
   ]
 }
