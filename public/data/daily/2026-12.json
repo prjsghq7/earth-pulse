@@ -186,11 +186,11 @@
     {
       "dateKst": "2026-12-06",
       "state": "provisional",
-      "count": 8,
-      "maxMagnitude": 4.8,
-      "averageMagnitude": 4.42,
-      "medianMagnitude": 4.4,
-      "medianDepthKm": 102.3,
+      "count": 17,
+      "maxMagnitude": 5.6,
+      "averageMagnitude": 4.48,
+      "medianMagnitude": 4.5,
+      "medianDepthKm": 74.4,
       "eventIds": [
         "us6000ufxr",
         "us6000ufy6",
@@ -199,7 +199,16 @@
         "us6000ufzl",
         "us6000ufzs",
         "us6000ug04",
-        "aka2026ychaxe"
+        "us6000ug01",
+        "us6000ug08",
+        "us6000ug0b",
+        "aka2026ychaxe",
+        "us6000ug1u",
+        "us6000ug1q",
+        "us6000ug2p",
+        "us6000ug32",
+        "us6000ug36",
+        "us6000ug3a"
       ]
     }
   ]
