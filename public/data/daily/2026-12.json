@@ -186,16 +186,20 @@
     {
       "dateKst": "2026-12-06",
       "state": "provisional",
-      "count": 4,
+      "count": 8,
       "maxMagnitude": 4.8,
       "averageMagnitude": 4.42,
       "medianMagnitude": 4.4,
-      "medianDepthKm": 146.9,
+      "medianDepthKm": 102.3,
       "eventIds": [
         "us6000ufxr",
         "us6000ufy6",
         "us6000ufys",
-        "us6000ufz5"
+        "us6000ufz5",
+        "us6000ufzl",
+        "us6000ufzs",
+        "us6000ug04",
+        "aka2026ychaxe"
       ]
     }
   ]

@@ -185797,7 +185797,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-05T18:50:27.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000ufy6",
@@ -185812,7 +185815,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-05T19:18:39.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000ufys",
@@ -185827,7 +185833,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-05T18:55:08.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000ufz5",
@@ -185842,6 +185851,69 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-05T19:50:16.040Z",
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "us6000ufzl",
+      "dateKst": "2026-12-06",
+      "timeUtc": "2026-12-05T20:28:38.763Z",
+      "magnitude": 4.6,
+      "magnitudeType": "mb",
+      "place": "103 km NNE of Tatsugō, Japan",
+      "depthKm": 74.381,
+      "longitude": 129.9919,
+      "latitude": 29.3134,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-05T20:44:39.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000ufzs",
+      "dateKst": "2026-12-06",
+      "timeUtc": "2026-12-05T21:24:57.836Z",
+      "magnitude": 4.2,
+      "magnitudeType": "mb",
+      "place": "52 km NNE of Calama, Chile",
+      "depthKm": 130.245,
+      "longitude": -68.7375,
+      "latitude": -22.0107,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-05T22:59:05.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000ug04",
+      "dateKst": "2026-12-06",
+      "timeUtc": "2026-12-05T21:55:39.475Z",
+      "magnitude": 4.7,
+      "magnitudeType": "mb",
+      "place": "88 km NW of Campo Verde, Peru",
+      "depthKm": 10,
+      "longitude": -75.459,
+      "latitude": -8.0127,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-06T00:03:37.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "aka2026ychaxe",
+      "dateKst": "2026-12-06",
+      "timeUtc": "2026-12-06T01:48:32.282Z",
+      "magnitude": 4.2,
+      "magnitudeType": "ml",
+      "place": "29 km S of Circle, Alaska",
+      "depthKm": 5,
+      "longitude": -143.957,
+      "latitude": 65.563,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-06T02:05:55.003Z",
       "month": "2026-12"
     }
   ]
