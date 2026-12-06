@@ -185923,7 +185923,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-06T03:17:51.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000ug08",
@@ -185938,7 +185941,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-06T04:15:18.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000ug0b",
@@ -185953,7 +185959,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-06T05:09:44.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "aka2026ychaxe",
@@ -185986,7 +185995,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-06T07:12:47.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000ug1q",
@@ -186001,7 +186013,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-06T08:11:47.236Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000ug2p",
@@ -186016,7 +186031,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-06T07:38:09.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000ug32",
@@ -186030,7 +186048,7 @@
       "latitude": 23.1023,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-06T10:42:22.263Z",
+      "updatedUtc": "2026-12-06T20:09:39.002Z",
       "month": "2026-12"
     },
     {
@@ -186046,7 +186064,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-06T10:24:53.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000ug3a",
@@ -186061,6 +186082,174 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-06T10:15:48.040Z",
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "us6000ug3f",
+      "dateKst": "2026-12-06",
+      "timeUtc": "2026-12-06T11:40:27.895Z",
+      "magnitude": 4.8,
+      "magnitudeType": "mb",
+      "place": "D'Entrecasteaux Islands region",
+      "depthKm": 10,
+      "longitude": 154.4747,
+      "latitude": -9.7111,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-06T12:09:50.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000ug3i",
+      "dateKst": "2026-12-06",
+      "timeUtc": "2026-12-06T12:17:48.594Z",
+      "magnitude": 4.9,
+      "magnitudeType": "mb",
+      "place": "D'Entrecasteaux Islands region",
+      "depthKm": 10,
+      "longitude": 154.1613,
+      "latitude": -10.0884,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-06T12:44:38.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000ug3j",
+      "dateKst": "2026-12-06",
+      "timeUtc": "2026-12-06T12:21:33.670Z",
+      "magnitude": 5.6,
+      "magnitudeType": "mww",
+      "place": "D'Entrecasteaux Islands region",
+      "depthKm": 10,
+      "longitude": 154.1799,
+      "latitude": -9.8918,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-06T14:28:45.514Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000ug3n",
+      "dateKst": "2026-12-06",
+      "timeUtc": "2026-12-06T12:47:38.883Z",
+      "magnitude": 5.2,
+      "magnitudeType": "mww",
+      "place": "249 km ESE of Tadine, New Caledonia",
+      "depthKm": 10,
+      "longitude": 170.2432,
+      "latitude": -22.0207,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-06T13:06:21.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000ug3u",
+      "dateKst": "2026-12-06",
+      "timeUtc": "2026-12-06T13:24:50.716Z",
+      "magnitude": 4.7,
+      "magnitudeType": "mb",
+      "place": "266 km ESE of Attu Station, Alaska",
+      "depthKm": 10,
+      "longitude": 176.5695,
+      "latitude": 51.6462,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-06T19:39:27.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000ug40",
+      "dateKst": "2026-12-06",
+      "timeUtc": "2026-12-06T13:50:44.061Z",
+      "magnitude": 4.6,
+      "magnitudeType": "mb",
+      "place": "52 km NNW of Pante Makasar, Timor Leste",
+      "depthKm": 126.504,
+      "longitude": 124.1377,
+      "latitude": -8.7882,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-06T15:13:56.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000ug4m",
+      "dateKst": "2026-12-07",
+      "timeUtc": "2026-12-06T16:17:48.233Z",
+      "magnitude": 4.7,
+      "magnitudeType": "mb",
+      "place": "Antarctic Peninsula",
+      "depthKm": 10,
+      "longitude": -62.0425,
+      "latitude": -64.822,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-06T17:17:42.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000ug4r",
+      "dateKst": "2026-12-07",
+      "timeUtc": "2026-12-06T17:33:52.141Z",
+      "magnitude": 5.3,
+      "magnitudeType": "mb",
+      "place": "71 km NW of Baa, Indonesia",
+      "depthKm": 10,
+      "longitude": 122.6067,
+      "latitude": -10.248,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-06T17:53:43.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000ug4w",
+      "dateKst": "2026-12-07",
+      "timeUtc": "2026-12-06T18:31:24.661Z",
+      "magnitude": 5,
+      "magnitudeType": "mb",
+      "place": "west of the Galapagos Islands",
+      "depthKm": 10,
+      "longitude": -99.14,
+      "latitude": 2.1259,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-06T18:46:57.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000ug59",
+      "dateKst": "2026-12-07",
+      "timeUtc": "2026-12-06T19:26:31.344Z",
+      "magnitude": 4.9,
+      "magnitudeType": "mb",
+      "place": "123 km ENE of Turpan, China",
+      "depthKm": 10,
+      "longitude": 90.6566,
+      "latitude": 43.2151,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-06T20:20:08.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000ug5g",
+      "dateKst": "2026-12-07",
+      "timeUtc": "2026-12-06T19:50:08.038Z",
+      "magnitude": 4.8,
+      "magnitudeType": "mb",
+      "place": "75 km SSE of Vilyuchinsk, Russia",
+      "depthKm": 75.898,
+      "longitude": 158.6338,
+      "latitude": 52.2657,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-06T20:08:10.040Z",
       "month": "2026-12"
     }
   ]
