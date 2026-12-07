@@ -186190,7 +186190,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-06T21:19:47.682Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000ug4m",
@@ -186223,7 +186226,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-06T23:15:34.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000ug4w",
@@ -186292,7 +186298,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-07T01:03:57.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "nn00927872",
@@ -186307,7 +186316,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-07T01:55:07.741Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000ug75",
@@ -186322,7 +186334,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-07T01:24:15.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000ug7a",
@@ -186337,6 +186352,159 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-07T02:21:57.040Z",
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "us6000ug7h",
+      "dateKst": "2026-12-07",
+      "timeUtc": "2026-12-07T03:00:27.556Z",
+      "magnitude": 4.9,
+      "magnitudeType": "mb",
+      "place": "249 km E of Levuka, Fiji",
+      "depthKm": 571.167,
+      "longitude": -178.3234,
+      "latitude": -18.0182,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-07T03:15:32.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000ug7p",
+      "dateKst": "2026-12-07",
+      "timeUtc": "2026-12-07T04:09:34.363Z",
+      "magnitude": 4.8,
+      "magnitudeType": "mb",
+      "place": "108 km SSE of Lata, Solomon Islands",
+      "depthKm": 35,
+      "longitude": 166.1964,
+      "latitude": -11.6247,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-07T04:30:37.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000ug86",
+      "dateKst": "2026-12-07",
+      "timeUtc": "2026-12-07T05:57:10.027Z",
+      "magnitude": 4.5,
+      "magnitudeType": "mb",
+      "place": "15 km SSE of Nakashibetsu, Japan",
+      "depthKm": 112.962,
+      "longitude": 145.057,
+      "latitude": 43.4193,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-07T08:39:57.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000ug8f",
+      "dateKst": "2026-12-07",
+      "timeUtc": "2026-12-07T07:10:25.624Z",
+      "magnitude": 4.6,
+      "magnitudeType": "mb",
+      "place": "71 km S of Gorontalo, Indonesia",
+      "depthKm": 127.828,
+      "longitude": 123.1042,
+      "latitude": -0.1038,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-07T09:14:10.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000ug8w",
+      "dateKst": "2026-12-07",
+      "timeUtc": "2026-12-07T09:41:05.833Z",
+      "magnitude": 4.3,
+      "magnitudeType": "mb",
+      "place": "south of the Fiji Islands",
+      "depthKm": 527.328,
+      "longitude": -179.8776,
+      "latitude": -23.8185,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-07T10:06:26.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000ug8x",
+      "dateKst": "2026-12-07",
+      "timeUtc": "2026-12-07T09:48:56.307Z",
+      "magnitude": 4.2,
+      "magnitudeType": "mb",
+      "place": "23 km SSE of Atlasovo, Russia",
+      "depthKm": 201.048,
+      "longitude": 159.8323,
+      "latitude": 55.4282,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-07T10:13:31.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000ug99",
+      "dateKst": "2026-12-07",
+      "timeUtc": "2026-12-07T11:01:04.675Z",
+      "magnitude": 4.5,
+      "magnitudeType": "mb",
+      "place": "52 km NE of Calama, Chile",
+      "depthKm": 114.87,
+      "longitude": -68.5418,
+      "latitude": -22.1442,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-07T11:16:10.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000ug9d",
+      "dateKst": "2026-12-07",
+      "timeUtc": "2026-12-07T11:08:53.405Z",
+      "magnitude": 4.9,
+      "magnitudeType": "mb",
+      "place": "180 km NW of Port-Olry, Vanuatu",
+      "depthKm": 10,
+      "longitude": 165.8025,
+      "latitude": -13.9821,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-07T11:30:30.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000ug9g",
+      "dateKst": "2026-12-07",
+      "timeUtc": "2026-12-07T12:14:09.363Z",
+      "magnitude": 4.8,
+      "magnitudeType": "mb",
+      "place": "100 km ESE of Madang, Papua New Guinea",
+      "depthKm": 104.28,
+      "longitude": 146.5922,
+      "latitude": -5.6296,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-07T12:30:17.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000ug9i",
+      "dateKst": "2026-12-07",
+      "timeUtc": "2026-12-07T12:22:31.600Z",
+      "magnitude": 4.6,
+      "magnitudeType": "mb",
+      "place": "2 km ESE of Tarragona, Philippines",
+      "depthKm": 146.96,
+      "longitude": 126.4695,
+      "latitude": 7.0431,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-07T12:38:22.040Z",
       "month": "2026-12"
     }
   ]
