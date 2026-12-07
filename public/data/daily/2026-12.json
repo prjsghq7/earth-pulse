@@ -220,17 +220,22 @@
     {
       "dateKst": "2026-12-07",
       "state": "provisional",
-      "count": 5,
-      "maxMagnitude": 5.3,
-      "averageMagnitude": 4.94,
-      "medianMagnitude": 4.9,
+      "count": 10,
+      "maxMagnitude": 5.2,
+      "averageMagnitude": 4.65,
+      "medianMagnitude": 4.75,
       "medianDepthKm": 10,
       "eventIds": [
+        "aka2026ydjnjt",
         "us6000ug4m",
         "us6000ug4r",
         "us6000ug4w",
         "us6000ug59",
-        "us6000ug5g"
+        "us6000ug5g",
+        "us6000ug6b",
+        "nn00927872",
+        "us6000ug75",
+        "us6000ug7a"
       ]
     }
   ]

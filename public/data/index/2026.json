@@ -186178,6 +186178,21 @@
       "month": "2026-12"
     },
     {
+      "id": "aka2026ydjnjt",
+      "dateKst": "2026-12-07",
+      "timeUtc": "2026-12-06T16:02:25.691Z",
+      "magnitude": 4.1,
+      "magnitudeType": "ml",
+      "place": "272 km ESE of Attu Station, Alaska",
+      "depthKm": 1.3,
+      "longitude": 176.624,
+      "latitude": 51.606,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-06T21:19:47.682Z",
+      "month": "2026-12"
+    },
+    {
       "id": "us6000ug4m",
       "dateKst": "2026-12-07",
       "timeUtc": "2026-12-06T16:17:48.233Z",
@@ -186190,21 +186205,24 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-06T17:17:42.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000ug4r",
       "dateKst": "2026-12-07",
-      "timeUtc": "2026-12-06T17:33:52.141Z",
-      "magnitude": 5.3,
+      "timeUtc": "2026-12-06T17:33:57.347Z",
+      "magnitude": 5.2,
       "magnitudeType": "mb",
-      "place": "71 km NW of Baa, Indonesia",
-      "depthKm": 10,
-      "longitude": 122.6067,
-      "latitude": -10.248,
+      "place": "57 km NW of Baa, Indonesia",
+      "depthKm": 55.58,
+      "longitude": 122.7149,
+      "latitude": -10.3308,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-06T17:53:43.040Z",
+      "updatedUtc": "2026-12-06T23:15:34.040Z",
       "month": "2026-12"
     },
     {
@@ -186220,7 +186238,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-06T18:46:57.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000ug59",
@@ -186235,7 +186256,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-06T20:20:08.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000ug5g",
@@ -186250,6 +186274,69 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-06T20:08:10.040Z",
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "us6000ug6b",
+      "dateKst": "2026-12-07",
+      "timeUtc": "2026-12-06T22:22:30.645Z",
+      "magnitude": 4.6,
+      "magnitudeType": "mb",
+      "place": "120 km NNE of Cabodiongan, Philippines",
+      "depthKm": 10,
+      "longitude": 125.613,
+      "latitude": 13.6002,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-07T01:03:57.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "nn00927872",
+      "dateKst": "2026-12-07",
+      "timeUtc": "2026-12-06T23:30:49.250Z",
+      "magnitude": 4.11,
+      "magnitudeType": "mwr",
+      "place": "76 km NE of Tonopah, Nevada",
+      "depthKm": 10,
+      "longitude": -116.5107,
+      "latitude": 38.4525,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-07T01:55:07.741Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000ug75",
+      "dateKst": "2026-12-07",
+      "timeUtc": "2026-12-07T01:08:45.021Z",
+      "magnitude": 5,
+      "magnitudeType": "mww",
+      "place": "6 km WNW of Santa Ana Huista, Guatemala",
+      "depthKm": 222.646,
+      "longitude": -91.8821,
+      "latitude": 15.697,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-07T01:24:15.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us6000ug7a",
+      "dateKst": "2026-12-07",
+      "timeUtc": "2026-12-07T01:29:12.914Z",
+      "magnitude": 4.1,
+      "magnitudeType": "mb",
+      "place": "110 km NW of San Antonio de los Cobres, Argentina",
+      "depthKm": 259.141,
+      "longitude": -67.0056,
+      "latitude": -23.4468,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-07T02:21:57.040Z",
       "month": "2026-12"
     }
   ]
