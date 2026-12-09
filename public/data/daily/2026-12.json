@@ -287,18 +287,46 @@
     },
     {
       "dateKst": "2026-12-09",
-      "state": "provisional",
-      "count": 5,
-      "maxMagnitude": 5.4,
-      "averageMagnitude": 4.66,
-      "medianMagnitude": 4.6,
-      "medianDepthKm": 10,
+      "state": "final",
+      "count": 17,
+      "maxMagnitude": 5.9,
+      "averageMagnitude": 4.68,
+      "medianMagnitude": 4.5,
+      "medianDepthKm": 37.4,
       "eventIds": [
         "us6000uh19",
         "us6000uh1e",
         "us6000uh1z",
         "us6000uh2x",
-        "us6000uh2w"
+        "us6000uh2w",
+        "us6000uh3a",
+        "us6000uh5u",
+        "us6000uh6a",
+        "us6000uh6v",
+        "us6000uh6x",
+        "us6000uh70",
+        "us6000uh77",
+        "us6000uh76",
+        "us6000uh78",
+        "us6000uh7f",
+        "us6000uh9k",
+        "us6000uh7x"
+      ]
+    },
+    {
+      "dateKst": "2026-12-10",
+      "state": "provisional",
+      "count": 5,
+      "maxMagnitude": 5,
+      "averageMagnitude": 4.64,
+      "medianMagnitude": 4.6,
+      "medianDepthKm": 86.9,
+      "eventIds": [
+        "us6000uh99",
+        "us6000uhaa",
+        "us6000uhau",
+        "us6000uhb2",
+        "us6000uhb3"
       ]
     }
   ]
