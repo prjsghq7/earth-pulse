@@ -187557,7 +187557,7 @@
       "latitude": -7.9559,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-10T16:41:04.040Z",
+      "updatedUtc": "2026-12-11T14:45:13.855Z",
       "month": "2026-12"
     },
     {
@@ -187573,7 +187573,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-10T17:14:08.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000uhj2",
@@ -187588,7 +187591,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-10T18:24:43.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us6000uhkr",
@@ -187602,7 +187608,7 @@
       "latitude": 10.6966,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-11T03:46:06.602Z",
+      "updatedUtc": "2026-12-11T21:58:08.748Z",
       "month": "2026-12"
     },
     {
@@ -187618,7 +187624,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-11T01:35:43.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u5ht",
@@ -187632,7 +187641,7 @@
       "latitude": 38.1933,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-11T02:04:45.040Z",
+      "updatedUtc": "2026-12-11T18:45:58.117Z",
       "month": "2026-12"
     },
     {
@@ -187648,7 +187657,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-11T02:43:08.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u5ia",
@@ -187663,7 +187675,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-11T03:32:48.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u5ic",
@@ -187678,7 +187693,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-11T03:00:22.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u5im",
@@ -187693,6 +187711,24 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-11T03:29:52.040Z",
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "aka2026ylqbik",
+      "dateKst": "2026-12-11",
+      "timeUtc": "2026-12-11T03:15:50.545Z",
+      "magnitude": 4.2,
+      "magnitudeType": "ml",
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "depthKm": 5,
+      "longitude": 177.422,
+      "latitude": 51.886,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-11T06:57:56.107Z",
       "month": "2026-12"
     },
     {
@@ -187707,7 +187743,232 @@
       "latitude": 65.228,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-11T05:46:22.473Z",
+      "updatedUtc": "2026-12-11T23:10:57.134Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u5jy",
+      "dateKst": "2026-12-11",
+      "timeUtc": "2026-12-11T05:42:06.747Z",
+      "magnitude": 4.2,
+      "magnitudeType": "mb",
+      "place": "292 km ESE of Attu Station, Alaska",
+      "depthKm": 10,
+      "longitude": 177.0821,
+      "latitude": 51.7386,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-11T09:24:30.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u5je",
+      "dateKst": "2026-12-11",
+      "timeUtc": "2026-12-11T05:46:54.753Z",
+      "magnitude": 4.8,
+      "magnitudeType": "mb",
+      "place": "16 km ESE of Shi Yomi, India",
+      "depthKm": 10,
+      "longitude": 94.5294,
+      "latitude": 28.4659,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-11T07:04:33.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u5jx",
+      "dateKst": "2026-12-11",
+      "timeUtc": "2026-12-11T07:02:15.396Z",
+      "magnitude": 4.2,
+      "magnitudeType": "mb",
+      "place": "82 km W of San Antonio de los Cobres, Argentina",
+      "depthKm": 178.197,
+      "longitude": -67.1302,
+      "latitude": -24.2152,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-11T09:31:27.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u5k1",
+      "dateKst": "2026-12-11",
+      "timeUtc": "2026-12-11T07:13:10.971Z",
+      "magnitude": 4.4,
+      "magnitudeType": "mb",
+      "place": "6 km NE of Poblado 10, Mexico",
+      "depthKm": 155.96,
+      "longitude": -94.4045,
+      "latitude": 17.3145,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-11T09:38:54.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u5k4",
+      "dateKst": "2026-12-11",
+      "timeUtc": "2026-12-11T07:40:24.492Z",
+      "magnitude": 4.8,
+      "magnitudeType": "mb",
+      "place": "53 km E of Onagawa Chō, Japan",
+      "depthKm": 55.523,
+      "longitude": 142.0541,
+      "latitude": 38.4865,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-11T09:02:59.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u5kn",
+      "dateKst": "2026-12-11",
+      "timeUtc": "2026-12-11T09:04:24.249Z",
+      "magnitude": 4.4,
+      "magnitudeType": "mb",
+      "place": "288 km WNW of Houma, Tonga",
+      "depthKm": 539.612,
+      "longitude": -177.9251,
+      "latitude": -20.3282,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-11T11:51:56.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u5l9",
+      "dateKst": "2026-12-11",
+      "timeUtc": "2026-12-11T12:22:31.722Z",
+      "magnitude": 4.3,
+      "magnitudeType": "mb",
+      "place": "56 km SW of Ashkāsham, Afghanistan",
+      "depthKm": 91.569,
+      "longitude": 71.1404,
+      "latitude": 36.2849,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-11T14:31:12.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u5ld",
+      "dateKst": "2026-12-11",
+      "timeUtc": "2026-12-11T12:58:22.665Z",
+      "magnitude": 5,
+      "magnitudeType": "mb",
+      "place": "77 km ENE of Mutsu, Japan",
+      "depthKm": 88.951,
+      "longitude": 141.998,
+      "latitude": 41.6642,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-11T13:13:14.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u5lg",
+      "dateKst": "2026-12-11",
+      "timeUtc": "2026-12-11T13:20:00.264Z",
+      "magnitude": 5.1,
+      "magnitudeType": "mb",
+      "place": "238 km W of Adak, Alaska",
+      "depthKm": 10,
+      "longitude": 179.9356,
+      "latitude": 51.6345,
+      "status": "reviewed",
+      "tsunami": true,
+      "updatedUtc": "2026-12-11T19:30:12.034Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u5ly",
+      "dateKst": "2026-12-12",
+      "timeUtc": "2026-12-11T15:53:29.259Z",
+      "magnitude": 5,
+      "magnitudeType": "mww",
+      "place": "104 km E of Tomioka, Japan",
+      "depthKm": 29.626,
+      "longitude": 142.1856,
+      "latitude": 37.2411,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-11T16:42:07.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "aka2026ympqjz",
+      "dateKst": "2026-12-12",
+      "timeUtc": "2026-12-11T16:02:42.973Z",
+      "magnitude": 4,
+      "magnitudeType": "ml",
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "depthKm": 13.3,
+      "longitude": 177.198,
+      "latitude": 51.588,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-11T20:01:16.239Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u5m4",
+      "dateKst": "2026-12-12",
+      "timeUtc": "2026-12-11T16:24:55.582Z",
+      "magnitude": 4.9,
+      "magnitudeType": "mb",
+      "place": "120 km SSE of Sarangani, Philippines",
+      "depthKm": 88.826,
+      "longitude": 125.8271,
+      "latitude": 4.3731,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-11T16:41:07.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u5p8",
+      "dateKst": "2026-12-12",
+      "timeUtc": "2026-12-11T19:02:14.164Z",
+      "magnitude": 4.7,
+      "magnitudeType": "mb",
+      "place": "145 km S of Isangel, Vanuatu",
+      "depthKm": 35,
+      "longitude": 169.231,
+      "latitude": -20.8535,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-11T19:38:15.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u5pa",
+      "dateKst": "2026-12-12",
+      "timeUtc": "2026-12-11T19:14:57.393Z",
+      "magnitude": 4.4,
+      "magnitudeType": "mb",
+      "place": "74 km NNE of Maketu, New Zealand",
+      "depthKm": 229.032,
+      "longitude": 176.7889,
+      "latitude": -37.1473,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-11T19:47:13.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u5pp",
+      "dateKst": "2026-12-12",
+      "timeUtc": "2026-12-11T19:44:37.487Z",
+      "magnitude": 4.1,
+      "magnitudeType": "mb",
+      "place": "289 km ESE of Attu Station, Alaska",
+      "depthKm": 52.376,
+      "longitude": 176.9357,
+      "latitude": 51.642,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-11T22:20:02.040Z",
       "month": "2026-12"
     }
   ]
