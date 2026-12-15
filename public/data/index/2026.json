@@ -188730,7 +188730,7 @@
       "latitude": 51.7446,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-13T21:52:41.124Z",
+      "updatedUtc": "2026-12-14T19:51:46.931Z",
       "month": "2026-12"
     },
     {
@@ -188763,7 +188763,7 @@
       "latitude": 35.8443,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-14T04:52:16.912Z",
+      "updatedUtc": "2026-12-15T07:59:47.139Z",
       "month": "2026-12"
     },
     {
@@ -188779,7 +188779,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-13T23:33:37.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u61z",
@@ -188794,7 +188797,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-14T02:18:48.903Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u62h",
@@ -188809,7 +188815,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-14T02:07:15.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u62m",
@@ -188824,7 +188833,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-14T02:29:20.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u62v",
@@ -188839,7 +188851,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-14T03:26:16.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u631",
@@ -188854,7 +188869,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-14T04:49:29.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u639",
@@ -188869,7 +188887,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-14T05:12:05.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u63e",
@@ -188883,7 +188904,7 @@
       "latitude": 50.7403,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-14T08:24:21.592Z",
+      "updatedUtc": "2026-12-15T06:26:34.864Z",
       "month": "2026-12"
     },
     {
@@ -188899,7 +188920,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-14T07:24:25.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u63h",
@@ -188914,7 +188938,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-14T08:25:20.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u63p",
@@ -188929,7 +188956,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-14T10:08:42.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u63r",
@@ -188944,7 +188974,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-14T09:39:27.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u63t",
@@ -188959,7 +188992,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-14T09:22:22.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u63y",
@@ -188973,7 +189009,7 @@
       "latitude": 59.4069,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-14T12:46:08.040Z",
+      "updatedUtc": "2026-12-15T10:16:57.844Z",
       "month": "2026-12"
     },
     {
@@ -188989,6 +189025,219 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-14T11:26:13.040Z",
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "us7000u64g",
+      "dateKst": "2026-12-14",
+      "timeUtc": "2026-12-14T14:53:24.640Z",
+      "magnitude": 5.2,
+      "magnitudeType": "mww",
+      "place": "103 km SE of Vilyuchinsk, Russia",
+      "depthKm": 47.512,
+      "longitude": 159.5108,
+      "latitude": 52.29,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-14T15:10:48.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u64m",
+      "dateKst": "2026-12-15",
+      "timeUtc": "2026-12-14T16:20:51.525Z",
+      "magnitude": 4.6,
+      "magnitudeType": "mb",
+      "place": "Mariana Islands region",
+      "depthKm": 62.416,
+      "longitude": 146.1037,
+      "latitude": 19.6776,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-14T16:50:46.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u66t",
+      "dateKst": "2026-12-15",
+      "timeUtc": "2026-12-14T20:42:22.966Z",
+      "magnitude": 4.5,
+      "magnitudeType": "mb",
+      "place": "east of the Kuril Islands",
+      "depthKm": 10,
+      "longitude": 152.7548,
+      "latitude": 44.1877,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-14T21:07:11.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u66z",
+      "dateKst": "2026-12-15",
+      "timeUtc": "2026-12-14T21:03:25.171Z",
+      "magnitude": 4.8,
+      "magnitudeType": "mb",
+      "place": "Mid-Indian Ridge",
+      "depthKm": 10,
+      "longitude": 74.1408,
+      "latitude": -28.6303,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-15T00:37:34.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u67d",
+      "dateKst": "2026-12-15",
+      "timeUtc": "2026-12-14T21:54:24.490Z",
+      "magnitude": 4.6,
+      "magnitudeType": "mb",
+      "place": "271 km ESE of Attu Station, Alaska",
+      "depthKm": 10,
+      "longitude": 176.6571,
+      "latitude": 51.6492,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-15T08:57:05.921Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u67r",
+      "dateKst": "2026-12-15",
+      "timeUtc": "2026-12-14T23:16:15.360Z",
+      "magnitude": 4.5,
+      "magnitudeType": "mb",
+      "place": "292 km E of Levuka, Fiji",
+      "depthKm": 576.089,
+      "longitude": -177.9171,
+      "latitude": -18.1591,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-15T03:51:23.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u693",
+      "dateKst": "2026-12-15",
+      "timeUtc": "2026-12-15T02:19:59.892Z",
+      "magnitude": 4.7,
+      "magnitudeType": "mww",
+      "place": "161 km ESE of Taira, Japan",
+      "depthKm": 10,
+      "longitude": 129.6835,
+      "latitude": 26.1751,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-15T02:32:36.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u694",
+      "dateKst": "2026-12-15",
+      "timeUtc": "2026-12-15T02:25:40.376Z",
+      "magnitude": 4.7,
+      "magnitudeType": "mb",
+      "place": "14 km W of Sarangani, Philippines",
+      "depthKm": 77.804,
+      "longitude": 125.3333,
+      "latitude": 5.4061,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-15T02:44:54.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u699",
+      "dateKst": "2026-12-15",
+      "timeUtc": "2026-12-15T02:54:13.684Z",
+      "magnitude": 4.8,
+      "magnitudeType": "mb",
+      "place": "68 km E of Ossora, Russia",
+      "depthKm": 10,
+      "longitude": 164.2648,
+      "latitude": 59.3096,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-15T03:07:31.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u69m",
+      "dateKst": "2026-12-15",
+      "timeUtc": "2026-12-15T04:55:38.345Z",
+      "magnitude": 4.3,
+      "magnitudeType": "mb",
+      "place": "27 km N of Murghob, Tajikistan",
+      "depthKm": 142.531,
+      "longitude": 73.9144,
+      "latitude": 38.4143,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-15T05:13:49.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u6a3",
+      "dateKst": "2026-12-15",
+      "timeUtc": "2026-12-15T06:21:57.042Z",
+      "magnitude": 5.3,
+      "magnitudeType": "mww",
+      "place": "52 km ENE of Ossora, Russia",
+      "depthKm": 10,
+      "longitude": 163.9549,
+      "latitude": 59.3804,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-15T06:38:16.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u6a6",
+      "dateKst": "2026-12-15",
+      "timeUtc": "2026-12-15T06:43:48.868Z",
+      "magnitude": 4.6,
+      "magnitudeType": "mb",
+      "place": "97 km WSW of Abra Pampa, Argentina",
+      "depthKm": 235.282,
+      "longitude": -66.6082,
+      "latitude": -22.9821,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-15T09:41:36.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u6ac",
+      "dateKst": "2026-12-15",
+      "timeUtc": "2026-12-15T08:08:11.754Z",
+      "magnitude": 4.8,
+      "magnitudeType": "mb",
+      "place": "48 km E of Ossora, Russia",
+      "depthKm": 27.735,
+      "longitude": 163.9162,
+      "latitude": 59.2538,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-15T09:28:31.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u6b8",
+      "dateKst": "2026-12-15",
+      "timeUtc": "2026-12-15T11:21:21.991Z",
+      "magnitude": 4,
+      "magnitudeType": "mb",
+      "place": "226 km W of Port McNeill, Canada",
+      "depthKm": 10,
+      "longitude": -130.2837,
+      "latitude": 50.6721,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-15T11:44:55.502Z",
       "month": "2026-12"
     }
   ]
