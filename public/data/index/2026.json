@@ -190024,7 +190024,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-17T16:00:02.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u6uf",
@@ -190039,7 +190042,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-17T17:11:44.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "usd001616m",
@@ -190054,7 +190060,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-17T19:27:58.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     }
   ]
 }
