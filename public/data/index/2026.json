@@ -190277,6 +190277,66 @@
       "tsunami": false,
       "updatedUtc": "2026-12-18T13:44:00.040Z",
       "month": "2026-12"
+    },
+    {
+      "id": "us7000u72v",
+      "dateKst": "2026-12-19",
+      "timeUtc": "2026-12-18T15:12:21.291Z",
+      "magnitude": 4.3,
+      "magnitudeType": "mb",
+      "place": "32 km ESE of Yokohama, Japan",
+      "depthKm": 79.156,
+      "longitude": 141.6211,
+      "latitude": 40.9897,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-18T21:15:05.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u74t",
+      "dateKst": "2026-12-19",
+      "timeUtc": "2026-12-18T18:03:22.303Z",
+      "magnitude": 4.5,
+      "magnitudeType": "mb",
+      "place": "123 km WSW of Gorontalo, Indonesia",
+      "depthKm": 193.271,
+      "longitude": 121.9855,
+      "latitude": 0.256,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-18T18:24:22.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u751",
+      "dateKst": "2026-12-19",
+      "timeUtc": "2026-12-18T18:29:01.169Z",
+      "magnitude": 4.3,
+      "magnitudeType": "mb",
+      "place": "south of the Fiji Islands",
+      "depthKm": 393.152,
+      "longitude": -179.0011,
+      "latitude": -24.6684,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-18T18:55:03.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u75e",
+      "dateKst": "2026-12-19",
+      "timeUtc": "2026-12-18T19:42:55.555Z",
+      "magnitude": 5.5,
+      "magnitudeType": "mww",
+      "place": "central Mid-Atlantic Ridge",
+      "depthKm": 10,
+      "longitude": -26.5235,
+      "latitude": 0.6797,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-18T21:49:54.142Z",
+      "month": "2026-12"
     }
   ]
 }

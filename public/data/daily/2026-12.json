@@ -597,12 +597,17 @@
     {
       "dateKst": "2026-12-19",
       "state": "provisional",
-      "count": 0,
-      "maxMagnitude": null,
-      "averageMagnitude": null,
-      "medianMagnitude": null,
-      "medianDepthKm": null,
-      "eventIds": []
+      "count": 4,
+      "maxMagnitude": 5.5,
+      "averageMagnitude": 4.65,
+      "medianMagnitude": 4.4,
+      "medianDepthKm": 136.2,
+      "eventIds": [
+        "us7000u72v",
+        "us7000u74t",
+        "us7000u751",
+        "us7000u75e"
+      ]
     }
   ]
 }
