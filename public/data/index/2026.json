@@ -190078,7 +190078,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-18T01:58:25.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u6y7",
@@ -190093,7 +190096,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-18T03:24:46.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u6ya",
@@ -190108,7 +190114,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-18T04:01:33.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u6ye",
@@ -190123,7 +190132,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-18T04:34:40.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u6yw",
@@ -190138,7 +190150,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-18T07:08:22.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u6yx",
@@ -190152,7 +190167,7 @@
       "latitude": -9.4871,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-18T09:14:06.570Z",
+      "updatedUtc": "2026-12-18T09:52:28.140Z",
       "month": "2026-12"
     },
     {
@@ -190167,7 +190182,7 @@
       "latitude": 67.518,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-18T09:00:26.627Z",
+      "updatedUtc": "2026-12-18T10:18:41.040Z",
       "month": "2026-12"
     },
     {
@@ -190183,6 +190198,84 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-18T09:13:34.040Z",
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "us7000u71r",
+      "dateKst": "2026-12-18",
+      "timeUtc": "2026-12-18T10:13:23.622Z",
+      "magnitude": 4.8,
+      "magnitudeType": "mb",
+      "place": "296 km S of Sigatoka, Fiji",
+      "depthKm": 10,
+      "longitude": 177.2728,
+      "latitude": -20.8146,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-18T12:20:40.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u71v",
+      "dateKst": "2026-12-18",
+      "timeUtc": "2026-12-18T10:29:22.052Z",
+      "magnitude": 4.5,
+      "magnitudeType": "mb",
+      "place": "48 km SE of San Pedro de Atacama, Chile",
+      "depthKm": 119.581,
+      "longitude": -67.831,
+      "latitude": -23.1834,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-18T12:06:22.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u724",
+      "dateKst": "2026-12-18",
+      "timeUtc": "2026-12-18T12:23:23.335Z",
+      "magnitude": 4.3,
+      "magnitudeType": "mb",
+      "place": "32 km SSE of La Libertad, El Salvador",
+      "depthKm": 66.509,
+      "longitude": -89.2556,
+      "latitude": 13.2001,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-18T12:41:48.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u727",
+      "dateKst": "2026-12-18",
+      "timeUtc": "2026-12-18T12:54:45.853Z",
+      "magnitude": 7.1,
+      "magnitudeType": "mww",
+      "place": "East of Hokkaido, Japan",
+      "depthKm": 79.744,
+      "longitude": 147.6085,
+      "latitude": 44.0264,
+      "status": "reviewed",
+      "tsunami": true,
+      "updatedUtc": "2026-12-18T16:30:34.024Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u72g",
+      "dateKst": "2026-12-18",
+      "timeUtc": "2026-12-18T13:23:51.558Z",
+      "magnitude": 4.9,
+      "magnitudeType": "mb",
+      "place": "100 km SSE of Lorengau, Papua New Guinea",
+      "depthKm": 10,
+      "longitude": 147.7652,
+      "latitude": -2.7961,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-18T13:44:00.040Z",
       "month": "2026-12"
     }
   ]
