@@ -190736,6 +190736,51 @@
       "tsunami": false,
       "updatedUtc": "2026-12-19T15:00:51.040Z",
       "month": "2026-12"
+    },
+    {
+      "id": "us7000u7au",
+      "dateKst": "2026-12-20",
+      "timeUtc": "2026-12-19T17:08:49.681Z",
+      "magnitude": 4.4,
+      "magnitudeType": "mb",
+      "place": "271 km ESE of Attu Station, Alaska",
+      "depthKm": 10,
+      "longitude": 176.6493,
+      "latitude": 51.6404,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-19T19:07:48.748Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u7b4",
+      "dateKst": "2026-12-20",
+      "timeUtc": "2026-12-19T18:29:59.491Z",
+      "magnitude": 4.5,
+      "magnitudeType": "mb",
+      "place": "Kermadec Islands, New Zealand",
+      "depthKm": 213.822,
+      "longitude": -178.6966,
+      "latitude": -29.0162,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-19T18:56:55.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u7b9",
+      "dateKst": "2026-12-20",
+      "timeUtc": "2026-12-19T19:28:57.656Z",
+      "magnitude": 4.2,
+      "magnitudeType": "mb",
+      "place": "220 km E of Levuka, Fiji",
+      "depthKm": 585.767,
+      "longitude": -178.6238,
+      "latitude": -17.7595,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-19T19:48:04.040Z",
+      "month": "2026-12"
     }
   ]
 }
