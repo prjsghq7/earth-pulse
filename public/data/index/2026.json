@@ -190387,22 +190387,49 @@
       "rmsSeconds": null
     },
     {
+      "id": "us7000u75a",
+      "dateKst": "2026-12-19",
+      "timeUtc": "2026-12-18T19:41:51.651Z",
+      "magnitude": 4.4,
+      "magnitudeType": "mb",
+      "place": "96 km SW of Puerto Madero, Mexico",
+      "depthKm": 10,
+      "longitude": -93.0866,
+      "latitude": 14.131,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-19T15:23:28.040Z",
+      "month": "2026-12"
+    },
+    {
       "id": "us7000u75e",
       "dateKst": "2026-12-19",
-      "timeUtc": "2026-12-18T19:42:55.555Z",
+      "timeUtc": "2026-12-18T19:42:55.695Z",
       "magnitude": 5.5,
       "magnitudeType": "mww",
       "place": "central Mid-Atlantic Ridge",
       "depthKm": 10,
-      "longitude": -26.5235,
-      "latitude": 0.6797,
+      "longitude": -26.5406,
+      "latitude": 0.7752,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-18T21:49:54.142Z",
-      "month": "2026-12",
-      "stationCount": null,
-      "azimuthalGap": null,
-      "rmsSeconds": null
+      "updatedUtc": "2026-12-19T15:39:47.653Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u75j",
+      "dateKst": "2026-12-19",
+      "timeUtc": "2026-12-18T20:02:02.834Z",
+      "magnitude": 4.6,
+      "magnitudeType": "mb",
+      "place": "117 km SSW of Labuan, Indonesia",
+      "depthKm": 18.312,
+      "longitude": 105.42,
+      "latitude": -7.3562,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-19T16:01:18.040Z",
+      "month": "2026-12"
     },
     {
       "id": "us7000u76a",
@@ -190452,7 +190479,7 @@
       "latitude": 17.4092,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-19T10:38:24.247Z",
+      "updatedUtc": "2026-12-19T16:38:27.186Z",
       "month": "2026-12"
     },
     {
@@ -190510,6 +190537,21 @@
       "rmsSeconds": null
     },
     {
+      "id": "aka2026zakizs",
+      "dateKst": "2026-12-19",
+      "timeUtc": "2026-12-19T03:19:35.946Z",
+      "magnitude": 4.2,
+      "magnitudeType": "ml",
+      "place": "92 km S of Adak, Alaska",
+      "depthKm": 12.8,
+      "longitude": -176.418,
+      "latitude": 51.058,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-19T14:12:12.873Z",
+      "month": "2026-12"
+    },
+    {
       "id": "us7000u789",
       "dateKst": "2026-12-19",
       "timeUtc": "2026-12-19T04:00:35.529Z",
@@ -190539,7 +190581,7 @@
       "latitude": 13.8943,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-19T05:31:33.047Z",
+      "updatedUtc": "2026-12-19T13:51:19.497Z",
       "month": "2026-12"
     },
     {
@@ -190555,7 +190597,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-19T11:36:45.538Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u78h",
@@ -190570,7 +190615,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-19T08:12:42.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u78j",
@@ -190585,7 +190633,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-19T08:11:41.802Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u78k",
@@ -190600,7 +190651,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-19T08:48:52.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u79d",
@@ -190615,7 +190669,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-19T10:26:28.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u79f",
@@ -190630,6 +190687,54 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-19T09:24:16.040Z",
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "us7000u7ac",
+      "dateKst": "2026-12-19",
+      "timeUtc": "2026-12-19T14:13:58.751Z",
+      "magnitude": 4.5,
+      "magnitudeType": "mb",
+      "place": "45 km S of Jurm, Afghanistan",
+      "depthKm": 210.61,
+      "longitude": 70.8944,
+      "latitude": 36.46,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-19T15:03:17.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u7ad",
+      "dateKst": "2026-12-19",
+      "timeUtc": "2026-12-19T14:38:21.762Z",
+      "magnitude": 4.2,
+      "magnitudeType": "mb",
+      "place": "61 km WNW of La Ligua, Chile",
+      "depthKm": 35.453,
+      "longitude": -71.8391,
+      "latitude": -32.2451,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-19T16:47:37.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u7af",
+      "dateKst": "2026-12-19",
+      "timeUtc": "2026-12-19T14:43:33.467Z",
+      "magnitude": 4.9,
+      "magnitudeType": "mb",
+      "place": "294 km E of Levuka, Fiji",
+      "depthKm": 525.171,
+      "longitude": -177.9005,
+      "latitude": -18.1089,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-19T15:00:51.040Z",
       "month": "2026-12"
     }
   ]
