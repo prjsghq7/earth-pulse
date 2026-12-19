@@ -190345,7 +190345,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-18T22:32:18.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u757",
@@ -190360,7 +190363,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-18T22:42:47.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u75d",
@@ -190375,7 +190381,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-18T23:12:49.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u75e",
@@ -190408,7 +190417,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-19T01:04:44.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u76d",
@@ -190423,7 +190435,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-18T22:29:50.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u76p",
@@ -190437,7 +190452,7 @@
       "latitude": 17.4092,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-19T04:38:24.857Z",
+      "updatedUtc": "2026-12-19T10:38:24.247Z",
       "month": "2026-12"
     },
     {
@@ -190453,7 +190468,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-18T22:52:17.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u775",
@@ -190468,7 +190486,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-18T23:32:12.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u77a",
@@ -190483,7 +190504,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-19T01:25:10.340Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u789",
@@ -190498,7 +190522,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-19T04:16:24.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u78b",
@@ -190512,7 +190539,97 @@
       "latitude": 13.8943,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-19T04:31:07.040Z",
+      "updatedUtc": "2026-12-19T05:31:33.047Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u78e",
+      "dateKst": "2026-12-19",
+      "timeUtc": "2026-12-19T04:56:46.701Z",
+      "magnitude": 5.5,
+      "magnitudeType": "mww",
+      "place": "56 km S of Champerico, Guatemala",
+      "depthKm": 35,
+      "longitude": -91.9133,
+      "latitude": 13.7809,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-19T11:36:45.538Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u78h",
+      "dateKst": "2026-12-19",
+      "timeUtc": "2026-12-19T05:42:53.637Z",
+      "magnitude": 4.5,
+      "magnitudeType": "mb",
+      "place": "44 km SSE of Champerico, Guatemala",
+      "depthKm": 35,
+      "longitude": -91.7017,
+      "latitude": 13.9482,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-19T08:12:42.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u78j",
+      "dateKst": "2026-12-19",
+      "timeUtc": "2026-12-19T06:03:01.622Z",
+      "magnitude": 5.7,
+      "magnitudeType": "mww",
+      "place": "252 km SE of Masohi, Indonesia",
+      "depthKm": 10,
+      "longitude": 130.4188,
+      "latitude": -5.059,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-19T08:11:41.802Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u78k",
+      "dateKst": "2026-12-19",
+      "timeUtc": "2026-12-19T06:16:59.489Z",
+      "magnitude": 4.4,
+      "magnitudeType": "mb",
+      "place": "29 km ENE of Palekastro, Greece",
+      "depthKm": 10,
+      "longitude": 26.5693,
+      "latitude": 35.2683,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-19T08:48:52.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u79d",
+      "dateKst": "2026-12-19",
+      "timeUtc": "2026-12-19T08:22:59.141Z",
+      "magnitude": 4.5,
+      "magnitudeType": "mb",
+      "place": "170 km ESE of Kimbe, Papua New Guinea",
+      "depthKm": 10,
+      "longitude": 151.5398,
+      "latitude": -6.181,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-19T10:26:28.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u79f",
+      "dateKst": "2026-12-19",
+      "timeUtc": "2026-12-19T08:30:45.439Z",
+      "magnitude": 4.6,
+      "magnitudeType": "mb",
+      "place": "43 km SE of Astypálaia, Greece",
+      "depthKm": 127.872,
+      "longitude": 26.6955,
+      "latitude": 36.2756,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-19T09:24:16.040Z",
       "month": "2026-12"
     }
   ]
