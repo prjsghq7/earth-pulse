@@ -190857,7 +190857,7 @@
       "latitude": 38.91,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-20T04:55:18.186Z",
+      "updatedUtc": "2026-12-20T15:49:31.645Z",
       "month": "2026-12"
     },
     {
@@ -191017,7 +191017,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-20T05:20:35.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u7dn",
@@ -191032,7 +191035,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-20T06:05:26.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u7ds",
@@ -191046,7 +191052,22 @@
       "latitude": 43.3418,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-20T11:08:01.074Z",
+      "updatedUtc": "2026-12-20T13:08:08.125Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "aka2026zcofig",
+      "dateKst": "2026-12-20",
+      "timeUtc": "2026-12-20T07:14:31.013Z",
+      "magnitude": 4,
+      "magnitudeType": "ml",
+      "place": "293 km ESE of Attu Station, Alaska",
+      "depthKm": 5,
+      "longitude": 176.949,
+      "latitude": 51.575,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-20T16:41:54.610Z",
       "month": "2026-12"
     },
     {
@@ -191062,7 +191083,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-20T08:16:47.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u7e5",
@@ -191077,7 +191101,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-20T08:33:52.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u7ea",
@@ -191092,7 +191119,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-20T11:01:45.793Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u7eh",
@@ -191107,6 +191137,39 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-20T10:41:40.040Z",
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "us7000u7ep",
+      "dateKst": "2026-12-20",
+      "timeUtc": "2026-12-20T10:40:22.785Z",
+      "magnitude": 4.7,
+      "magnitudeType": "mb",
+      "place": "60 km E of Madang, Papua New Guinea",
+      "depthKm": 143.923,
+      "longitude": 146.3345,
+      "latitude": -5.2479,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-20T12:22:30.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u7f6",
+      "dateKst": "2026-12-20",
+      "timeUtc": "2026-12-20T13:09:25.881Z",
+      "magnitude": 5.2,
+      "magnitudeType": "mww",
+      "place": "185 km NE of Neiafu, Tonga",
+      "depthKm": 10,
+      "longitude": -172.5998,
+      "latitude": -17.6194,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-20T13:29:32.040Z",
       "month": "2026-12"
     }
   ]

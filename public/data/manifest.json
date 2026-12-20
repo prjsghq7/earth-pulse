@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-12-20T12:00:14.464Z",
-  "generatedAt": "2026-12-20T12:00:14.464Z",
+  "dataVersion": "2026-12-20T17:13:39.823Z",
+  "generatedAt": "2026-12-20T17:13:39.823Z",
   "files": [
     {
       "path": "backfill-status.json",
@@ -9149,9 +9149,9 @@
     },
     {
       "path": "daily/2026-12.json",
-      "sha256": "5d1199a561340c872fb22d8805ad9e4a484db408337a9fcec03e89f1a23ad040",
-      "bytes": 14559,
-      "recordCount": 20
+      "sha256": "459be45798cbf1c7b91e36e1aca39137b5117abb542f1dce91ae6c964591d687",
+      "bytes": 14853,
+      "recordCount": 21
     },
     {
       "path": "events/1900-01.json",
@@ -18293,9 +18293,9 @@
     },
     {
       "path": "events/2026-12.json",
-      "sha256": "47b04056e022310d9c94eee69eaf572f394cecf47e6ad3b37d169dee7cbb4870",
-      "bytes": 394808,
-      "recordCount": 441
+      "sha256": "d71483d4f99d5017a8838ad91f5faea1e693b073be0dc4d55bad8ffa271f35d8",
+      "bytes": 397502,
+      "recordCount": 444
     },
     {
       "path": "index/1900.json",
@@ -19055,13 +19055,13 @@
     },
     {
       "path": "index/2026.json",
-      "sha256": "fcd1a6772a70cdce02f9a9272aefa5263ce0c3e54023eefeb3a84054b13b45fe",
-      "bytes": 5381268,
-      "recordCount": 13111
+      "sha256": "4b20473f7eff951d28862268c350455aae262f0ab1278db2ae194b6d14a08dbd",
+      "bytes": 5383028,
+      "recordCount": 13114
     },
     {
       "path": "status.json",
-      "sha256": "c0702259064d8201bff332adb64b822a778cf7014448b346b7d26fe80feb10db",
+      "sha256": "93f19b52f95d0d9f70265a4d3c3cf0f6f1563f830ea6f826c5134d14d95a818c",
       "bytes": 804,
       "recordCount": 1
     }
