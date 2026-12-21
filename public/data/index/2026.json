@@ -191185,7 +191185,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-20T23:29:54.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u7hy",
@@ -191200,7 +191203,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-20T22:57:23.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u7ic",
@@ -191215,7 +191221,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-21T04:23:06.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u7in",
@@ -191230,7 +191239,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-21T02:19:46.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u7ir",
@@ -191245,7 +191257,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-21T02:06:47.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u7iy",
@@ -191260,6 +191275,69 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-21T04:26:51.040Z",
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "us7000u7j0",
+      "dateKst": "2026-12-21",
+      "timeUtc": "2026-12-21T04:11:00.728Z",
+      "magnitude": 4.5,
+      "magnitudeType": "mb",
+      "place": "85 km SSW of Finschhafen, Papua New Guinea",
+      "depthKm": 46.888,
+      "longitude": 147.6117,
+      "latitude": -7.2934,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-21T05:24:12.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u7jd",
+      "dateKst": "2026-12-21",
+      "timeUtc": "2026-12-21T05:03:48.916Z",
+      "magnitude": 4.3,
+      "magnitudeType": "mb",
+      "place": "162 km SE of Attu Station, Alaska",
+      "depthKm": 35,
+      "longitude": 174.7845,
+      "latitude": 51.7655,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-21T10:05:05.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u7kb",
+      "dateKst": "2026-12-21",
+      "timeUtc": "2026-12-21T07:23:11.957Z",
+      "magnitude": 5,
+      "magnitudeType": "mb",
+      "place": "8 km NE of La Cocha, Argentina",
+      "depthKm": 10,
+      "longitude": -65.5325,
+      "latitude": -27.7143,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-21T08:59:08.693Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u7lg",
+      "dateKst": "2026-12-21",
+      "timeUtc": "2026-12-21T12:40:37.432Z",
+      "magnitude": 5.3,
+      "magnitudeType": "mb",
+      "place": "32 km ESE of Erciş, Turkey",
+      "depthKm": 10,
+      "longitude": 43.6766,
+      "latitude": 38.866,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-21T13:17:19.040Z",
       "month": "2026-12"
     }
   ]
