@@ -671,12 +671,19 @@
     {
       "dateKst": "2026-12-21",
       "state": "provisional",
-      "count": 0,
-      "maxMagnitude": null,
-      "averageMagnitude": null,
-      "medianMagnitude": null,
-      "medianDepthKm": null,
-      "eventIds": []
+      "count": 6,
+      "maxMagnitude": 4.9,
+      "averageMagnitude": 4.5,
+      "medianMagnitude": 4.4,
+      "medianDepthKm": 154,
+      "eventIds": [
+        "us7000u7h9",
+        "us7000u7hy",
+        "us7000u7ic",
+        "us7000u7in",
+        "us7000u7ir",
+        "us7000u7iy"
+      ]
     }
   ]
 }
