@@ -191449,7 +191449,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-21T17:12:52.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u7nf",
@@ -191464,7 +191467,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-21T19:46:20.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u7pb",
@@ -191479,7 +191485,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-21T18:59:33.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u7pn",
@@ -191494,7 +191503,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-21T19:17:28.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "aka2026zfirrz",
@@ -191509,7 +191521,10 @@
       "status": "reviewed",
       "tsunami": true,
       "updatedUtc": "2026-12-21T21:35:15.085Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u7qc",
@@ -191524,7 +191539,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-21T20:40:55.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u7qu",
@@ -191538,7 +191556,67 @@
       "latitude": 52.2169,
       "status": "reviewed",
       "tsunami": true,
-      "updatedUtc": "2026-12-21T21:47:06.580Z",
+      "updatedUtc": "2026-12-22T02:57:13.392Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u7tf",
+      "dateKst": "2026-12-22",
+      "timeUtc": "2026-12-22T01:16:19.029Z",
+      "magnitude": 4.9,
+      "magnitudeType": "mb",
+      "place": "176 km SE of Vilyuchinsk, Russia",
+      "depthKm": 23.278,
+      "longitude": 160.2466,
+      "latitude": 51.8132,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-22T01:30:32.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u7tr",
+      "dateKst": "2026-12-22",
+      "timeUtc": "2026-12-22T02:20:41.181Z",
+      "magnitude": 4.5,
+      "magnitudeType": "mb",
+      "place": "53 km WSW of Carahue, Chile",
+      "depthKm": 32.091,
+      "longitude": -73.7341,
+      "latitude": -38.8972,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-22T04:28:04.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u7u1",
+      "dateKst": "2026-12-22",
+      "timeUtc": "2026-12-22T03:46:50.062Z",
+      "magnitude": 4.7,
+      "magnitudeType": "mb",
+      "place": "56 km ESE of Neiafu, Tonga",
+      "depthKm": 10,
+      "longitude": -173.463,
+      "latitude": -18.7536,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-22T04:03:52.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u7uc",
+      "dateKst": "2026-12-22",
+      "timeUtc": "2026-12-22T05:42:50.246Z",
+      "magnitude": 4.9,
+      "magnitudeType": "mb",
+      "place": "41 km WSW of Carahue, Chile",
+      "depthKm": 34.867,
+      "longitude": -73.5616,
+      "latitude": -38.9123,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-22T06:15:37.040Z",
       "month": "2026-12"
     }
   ]
