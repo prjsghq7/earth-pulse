@@ -191556,7 +191556,7 @@
       "latitude": 52.2169,
       "status": "reviewed",
       "tsunami": true,
-      "updatedUtc": "2026-12-22T02:57:13.392Z",
+      "updatedUtc": "2026-12-22T14:57:12.595Z",
       "month": "2026-12"
     },
     {
@@ -191572,7 +191572,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-22T01:30:32.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u7tr",
@@ -191587,7 +191590,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-22T04:28:04.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u7u1",
@@ -191602,7 +191608,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-22T04:03:52.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u7uc",
@@ -191617,6 +191626,99 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-22T06:15:37.040Z",
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "us7000u7un",
+      "dateKst": "2026-12-22",
+      "timeUtc": "2026-12-22T06:14:53.174Z",
+      "magnitude": 4.3,
+      "magnitudeType": "mb",
+      "place": "82 km SSE of Adak, Alaska",
+      "depthKm": 36.086,
+      "longitude": -176.3839,
+      "latitude": 51.153,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-22T12:35:59.399Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u7v7",
+      "dateKst": "2026-12-22",
+      "timeUtc": "2026-12-22T09:30:13.456Z",
+      "magnitude": 5,
+      "magnitudeType": "mb",
+      "place": "111 km SW of Bandar Lampung, Indonesia",
+      "depthKm": 30.82,
+      "longitude": 104.4741,
+      "latitude": -6.0516,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-22T09:57:49.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u7vj",
+      "dateKst": "2026-12-22",
+      "timeUtc": "2026-12-22T11:33:18.465Z",
+      "magnitude": 4.5,
+      "magnitudeType": "mb",
+      "place": "203 km ESE of Ust’-Kamchatsk Staryy, Russia",
+      "depthKm": 10,
+      "longitude": 165.4691,
+      "latitude": 55.5117,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-22T12:37:00.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u7vv",
+      "dateKst": "2026-12-22",
+      "timeUtc": "2026-12-22T12:48:21.255Z",
+      "magnitude": 4.4,
+      "magnitudeType": "mb",
+      "place": "130 km NNE of Ruteng, Indonesia",
+      "depthKm": 10,
+      "longitude": 120.9106,
+      "latitude": -7.5189,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-22T13:46:49.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "aka2026zgurkd",
+      "dateKst": "2026-12-22",
+      "timeUtc": "2026-12-22T14:26:53.778Z",
+      "magnitude": 4.1,
+      "magnitudeType": "ml",
+      "place": "68 km WNW of Happy Valley, Alaska",
+      "depthKm": 128.8,
+      "longitude": -152.927,
+      "latitude": 60.108,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-22T16:21:09.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u7w9",
+      "dateKst": "2026-12-23",
+      "timeUtc": "2026-12-22T15:00:29.682Z",
+      "magnitude": 4.5,
+      "magnitudeType": "mb",
+      "place": "46 km SW of Kandrian, Papua New Guinea",
+      "depthKm": 68.056,
+      "longitude": 149.3026,
+      "latitude": -6.5535,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-22T15:53:56.040Z",
       "month": "2026-12"
     }
   ]
