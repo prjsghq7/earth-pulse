@@ -191736,7 +191736,7 @@
       "latitude": 37.0406,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-22T22:37:51.974Z",
+      "updatedUtc": "2026-12-23T02:46:31.961Z",
       "month": "2026-12"
     },
     {
@@ -191752,7 +191752,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-22T17:25:50.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u7xj",
@@ -191767,7 +191770,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-22T19:50:56.648Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u7y1",
@@ -191782,7 +191788,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-22T21:02:34.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u7y7",
@@ -191797,7 +191806,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-22T20:42:01.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u7y9",
@@ -191811,7 +191823,52 @@
       "latitude": 42.4938,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-22T22:49:59.933Z",
+      "updatedUtc": "2026-12-23T02:50:05.367Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u7zv",
+      "dateKst": "2026-12-23",
+      "timeUtc": "2026-12-23T00:05:05.160Z",
+      "magnitude": 4.7,
+      "magnitudeType": "mb",
+      "place": "62 km NW of Abra Pampa, Argentina",
+      "depthKm": 266.679,
+      "longitude": -66.1691,
+      "latitude": -22.3661,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-23T05:08:46.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u804",
+      "dateKst": "2026-12-23",
+      "timeUtc": "2026-12-23T00:45:13.918Z",
+      "magnitude": 4.7,
+      "magnitudeType": "mb",
+      "place": "7 km SE of El Cacao, Panama",
+      "depthKm": 10,
+      "longitude": -80.3572,
+      "latitude": 7.406,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-23T05:21:12.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u80r",
+      "dateKst": "2026-12-23",
+      "timeUtc": "2026-12-23T03:07:58.243Z",
+      "magnitude": 4.2,
+      "magnitudeType": "mb",
+      "place": "Bonin Islands, Japan region",
+      "depthKm": 467.245,
+      "longitude": 139.7224,
+      "latitude": 27.8918,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-23T04:21:39.040Z",
       "month": "2026-12"
     }
   ]
