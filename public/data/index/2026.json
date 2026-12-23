@@ -191737,7 +191737,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-23T02:46:31.961Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u7x8",
@@ -191823,7 +191826,7 @@
       "latitude": 42.4938,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-23T02:50:05.367Z",
+      "updatedUtc": "2026-12-23T08:50:04.916Z",
       "month": "2026-12"
     },
     {
@@ -191839,7 +191842,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-23T05:08:46.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u804",
@@ -191854,7 +191860,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-23T05:21:12.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u80r",
@@ -191869,6 +191878,84 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-23T04:21:39.040Z",
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "us7000u81e",
+      "dateKst": "2026-12-23",
+      "timeUtc": "2026-12-23T07:10:52.179Z",
+      "magnitude": 4.9,
+      "magnitudeType": "mb",
+      "place": "south of the Fiji Islands",
+      "depthKm": 521.751,
+      "longitude": 179.9064,
+      "latitude": -23.7772,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-23T07:28:01.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u820",
+      "dateKst": "2026-12-23",
+      "timeUtc": "2026-12-23T09:11:12.351Z",
+      "magnitude": 4.6,
+      "magnitudeType": "mb",
+      "place": "99 km E of La Tirana, Chile",
+      "depthKm": 122.837,
+      "longitude": -68.7062,
+      "latitude": -20.3034,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-23T11:13:42.602Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u821",
+      "dateKst": "2026-12-23",
+      "timeUtc": "2026-12-23T09:26:30.481Z",
+      "magnitude": 4.3,
+      "magnitudeType": "mb",
+      "place": "262 km ENE of Lospalos, Timor Leste",
+      "depthKm": 156.694,
+      "longitude": 129.0201,
+      "latitude": -7.2727,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-23T11:15:48.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u82k",
+      "dateKst": "2026-12-23",
+      "timeUtc": "2026-12-23T12:02:52.275Z",
+      "magnitude": 4.5,
+      "magnitudeType": "mb",
+      "place": "33 km NE of Okhotsk, Russia",
+      "depthKm": 10,
+      "longitude": 143.6868,
+      "latitude": 59.5424,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-23T12:18:46.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u82u",
+      "dateKst": "2026-12-23",
+      "timeUtc": "2026-12-23T13:06:54.991Z",
+      "magnitude": 5,
+      "magnitudeType": "mb",
+      "place": "north of Svalbard",
+      "depthKm": 10,
+      "longitude": 29.3635,
+      "latitude": 86.0119,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-23T13:21:23.040Z",
       "month": "2026-12"
     }
   ]
