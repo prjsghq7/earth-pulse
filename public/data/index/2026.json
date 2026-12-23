@@ -191772,11 +191772,8 @@
       "latitude": 64.6137,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-22T19:50:56.648Z",
-      "month": "2026-12",
-      "stationCount": null,
-      "azimuthalGap": null,
-      "rmsSeconds": null
+      "updatedUtc": "2026-12-23T17:51:38.816Z",
+      "month": "2026-12"
     },
     {
       "id": "us7000u7y1",
@@ -191826,7 +191823,7 @@
       "latitude": 42.4938,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-23T08:50:04.916Z",
+      "updatedUtc": "2026-12-23T17:29:39.538Z",
       "month": "2026-12"
     },
     {
@@ -191896,7 +191893,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-23T07:28:01.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u820",
@@ -191911,7 +191911,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-23T11:13:42.602Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u821",
@@ -191926,7 +191929,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-23T11:15:48.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u82k",
@@ -191941,7 +191947,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-23T12:18:46.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u82u",
@@ -191956,6 +191965,84 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-23T13:21:23.040Z",
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "us7000u82x",
+      "dateKst": "2026-12-23",
+      "timeUtc": "2026-12-23T13:13:45.094Z",
+      "magnitude": 4.5,
+      "magnitudeType": "mb",
+      "place": "south of the Fiji Islands",
+      "depthKm": 649.734,
+      "longitude": 178.5877,
+      "latitude": -26.1277,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-23T15:02:39.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u830",
+      "dateKst": "2026-12-23",
+      "timeUtc": "2026-12-23T13:36:43.256Z",
+      "magnitude": 4.3,
+      "magnitudeType": "mb",
+      "place": "Revilla Gigedo Islands region",
+      "depthKm": 10,
+      "longitude": -109.1358,
+      "latitude": 19.567,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-23T15:38:29.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u837",
+      "dateKst": "2026-12-23",
+      "timeUtc": "2026-12-23T14:38:22.906Z",
+      "magnitude": 5,
+      "magnitudeType": "mb",
+      "place": "Southwest Indian Ridge",
+      "depthKm": 10,
+      "longitude": 58.4561,
+      "latitude": -31.2604,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-23T14:58:14.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u83i",
+      "dateKst": "2026-12-24",
+      "timeUtc": "2026-12-23T15:57:04.809Z",
+      "magnitude": 4.9,
+      "magnitudeType": "mb",
+      "place": "71 km SSE of Copiapó, Chile",
+      "depthKm": 89.38,
+      "longitude": -70.026,
+      "latitude": -27.9537,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-23T16:30:51.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u83r",
+      "dateKst": "2026-12-24",
+      "timeUtc": "2026-12-23T16:21:55.041Z",
+      "magnitude": 5.3,
+      "magnitudeType": "mb",
+      "place": "South Sandwich Islands region",
+      "depthKm": 35,
+      "longitude": -25.2217,
+      "latitude": -57.7781,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-23T16:42:18.040Z",
       "month": "2026-12"
     }
   ]
