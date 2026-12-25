@@ -192388,7 +192388,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-24T20:08:25.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u8c3",
@@ -192402,7 +192405,7 @@
       "latitude": 32.3667,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-24T23:57:32.975Z",
+      "updatedUtc": "2026-12-25T05:20:48.320Z",
       "month": "2026-12"
     },
     {
@@ -192454,7 +192457,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-24T19:53:39.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u8dl",
@@ -192468,7 +192474,97 @@
       "latitude": 35.4465,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-25T00:26:12.633Z",
+      "updatedUtc": "2026-12-25T09:53:34.771Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u8ek",
+      "dateKst": "2026-12-25",
+      "timeUtc": "2026-12-25T02:47:09.136Z",
+      "magnitude": 4.8,
+      "magnitudeType": "mb",
+      "place": "17 km WSW of Orkney, South Africa",
+      "depthKm": 10,
+      "longitude": 26.5181,
+      "latitude": -27.0567,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-25T09:22:26.271Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u8ep",
+      "dateKst": "2026-12-25",
+      "timeUtc": "2026-12-25T03:29:13.181Z",
+      "magnitude": 4.5,
+      "magnitudeType": "mb",
+      "place": "93 km SSW of Atocha, Bolivia",
+      "depthKm": 236.364,
+      "longitude": -66.6767,
+      "latitude": -21.6658,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-25T04:15:01.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "aka2026zlpyqj",
+      "dateKst": "2026-12-25",
+      "timeUtc": "2026-12-25T05:03:30.019Z",
+      "magnitude": 4.3,
+      "magnitudeType": "ml",
+      "place": "297 km ESE of Attu Station, Alaska",
+      "depthKm": 1.2,
+      "longitude": 176.878,
+      "latitude": 51.44,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-25T09:56:10.596Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "aka2026zlughb",
+      "dateKst": "2026-12-25",
+      "timeUtc": "2026-12-25T07:12:20.770Z",
+      "magnitude": 4,
+      "magnitudeType": "ml",
+      "place": "41 km W of Anchor Point, Alaska",
+      "depthKm": 105.6,
+      "longitude": -152.574,
+      "latitude": 59.808,
+      "status": "automatic",
+      "tsunami": false,
+      "updatedUtc": "2026-12-25T10:03:18.023Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u8fm",
+      "dateKst": "2026-12-25",
+      "timeUtc": "2026-12-25T08:26:37.205Z",
+      "magnitude": 4.4,
+      "magnitudeType": "mb",
+      "place": "117 km NNW of Hirara, Japan",
+      "depthKm": 10,
+      "longitude": 124.7601,
+      "latitude": 25.7479,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-25T09:09:04.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u8fv",
+      "dateKst": "2026-12-25",
+      "timeUtc": "2026-12-25T09:16:36.739Z",
+      "magnitude": 5.1,
+      "magnitudeType": "mww",
+      "place": "173 km ESE of Gizo, Solomon Islands",
+      "depthKm": 10,
+      "longitude": 158.1527,
+      "latitude": -8.9773,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-25T09:33:16.040Z",
       "month": "2026-12"
     }
   ]
