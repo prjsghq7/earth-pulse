@@ -192406,7 +192406,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-25T05:20:48.320Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u8cb",
@@ -192474,7 +192477,7 @@
       "latitude": 35.4465,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-25T09:53:34.771Z",
+      "updatedUtc": "2026-12-25T13:57:14.809Z",
       "month": "2026-12"
     },
     {
@@ -192489,7 +192492,7 @@
       "latitude": -27.0567,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-25T09:22:26.271Z",
+      "updatedUtc": "2026-12-25T11:36:18.911Z",
       "month": "2026-12"
     },
     {
@@ -192505,7 +192508,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-25T04:15:01.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "aka2026zlpyqj",
@@ -192520,7 +192526,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-25T09:56:10.596Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "aka2026zlughb",
@@ -192535,7 +192544,10 @@
       "status": "automatic",
       "tsunami": false,
       "updatedUtc": "2026-12-25T10:03:18.023Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u8fm",
@@ -192550,7 +192562,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-25T09:09:04.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u8fv",
@@ -192565,6 +192580,69 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-25T09:33:16.040Z",
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "us7000u8gw",
+      "dateKst": "2026-12-25",
+      "timeUtc": "2026-12-25T11:45:56.417Z",
+      "magnitude": 5,
+      "magnitudeType": "mb",
+      "place": "South Sandwich Islands region",
+      "depthKm": 114.591,
+      "longitude": -27.7758,
+      "latitude": -56.0527,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-25T12:05:29.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u8i2",
+      "dateKst": "2026-12-26",
+      "timeUtc": "2026-12-25T15:18:16.354Z",
+      "magnitude": 4.9,
+      "magnitudeType": "mb",
+      "place": "135 km SW of Puerto Madero, Mexico",
+      "depthKm": 10,
+      "longitude": -93.2365,
+      "latitude": 13.787,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-25T15:48:57.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "aka2026zmlkgb",
+      "dateKst": "2026-12-26",
+      "timeUtc": "2026-12-25T15:46:36.805Z",
+      "magnitude": 4,
+      "magnitudeType": "ml",
+      "place": "37 km E of Yakutat, Alaska",
+      "depthKm": 5,
+      "longitude": -139.073,
+      "latitude": 59.526,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-25T17:53:43.597Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "attqlyja",
+      "dateKst": "2026-12-26",
+      "timeUtc": "2026-12-25T15:47:34.000Z",
+      "magnitude": 4.1,
+      "magnitudeType": "ml",
+      "place": "35 km E of Yakutat, Alaska",
+      "depthKm": 8,
+      "longitude": -139.1,
+      "latitude": 59.6,
+      "status": "automatic",
+      "tsunami": true,
+      "updatedUtc": "2026-12-25T15:59:05.361Z",
       "month": "2026-12"
     }
   ]
