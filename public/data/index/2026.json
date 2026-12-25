@@ -192376,6 +192376,21 @@
       "month": "2026-12"
     },
     {
+      "id": "us7000u8bu",
+      "dateKst": "2026-12-25",
+      "timeUtc": "2026-12-24T15:25:17.666Z",
+      "magnitude": 4.5,
+      "magnitudeType": "mb",
+      "place": "western Indian-Antarctic Ridge",
+      "depthKm": 10,
+      "longitude": 125.5391,
+      "latitude": -49.758,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-24T20:08:25.040Z",
+      "month": "2026-12"
+    },
+    {
       "id": "us7000u8c3",
       "dateKst": "2026-12-25",
       "timeUtc": "2026-12-24T16:23:53.844Z",
@@ -192387,7 +192402,7 @@
       "latitude": 32.3667,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-24T18:10:38.666Z",
+      "updatedUtc": "2026-12-24T23:57:32.975Z",
       "month": "2026-12"
     },
     {
@@ -192403,7 +192418,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-24T17:19:15.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u8cg",
@@ -192418,6 +192436,39 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-24T18:00:46.040Z",
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "us7000u8ck",
+      "dateKst": "2026-12-25",
+      "timeUtc": "2026-12-24T18:41:02.641Z",
+      "magnitude": 4.4,
+      "magnitudeType": "mb",
+      "place": "Owen Fracture Zone region",
+      "depthKm": 10,
+      "longitude": 56.6363,
+      "latitude": 14.2139,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-24T19:53:39.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u8dl",
+      "dateKst": "2026-12-25",
+      "timeUtc": "2026-12-24T23:00:23.005Z",
+      "magnitude": 4.8,
+      "magnitudeType": "mb",
+      "place": "2 km S of Yamato, Japan",
+      "depthKm": 106.938,
+      "longitude": 139.4503,
+      "latitude": 35.4465,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-25T00:26:12.633Z",
       "month": "2026-12"
     }
   ]
