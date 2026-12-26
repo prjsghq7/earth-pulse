@@ -14824,7 +14824,7 @@
       "timeUtc": "2026-12-25T15:46:36.805Z",
       "dateKst": "2026-12-26",
       "timeKst": "00:46:36",
-      "updatedUtc": "2026-12-25T17:53:43.597Z",
+      "updatedUtc": "2026-12-26T15:52:22.169Z",
       "longitude": -139.073,
       "latitude": 59.526,
       "depthKm": 5,
@@ -14842,7 +14842,7 @@
       "stationCount": 144,
       "azimuthalGap": 112,
       "rmsSeconds": 0.9,
-      "qualityCheckedAt": "2026-12-25T18:40:11.885Z"
+      "qualityCheckedAt": "2026-12-26T17:38:07.619Z"
     },
     {
       "id": "attqlyja",
@@ -15272,14 +15272,14 @@
       "timeUtc": "2026-12-26T08:58:07.116Z",
       "dateKst": "2026-12-26",
       "timeKst": "17:58:07",
-      "updatedUtc": "2026-12-26T09:34:10.417Z",
+      "updatedUtc": "2026-12-26T13:34:22.047Z",
       "longitude": 105.6369,
       "latitude": 29.0843,
       "depthKm": 10,
       "status": "reviewed",
       "tsunami": false,
       "alert": null,
-      "felt": 4,
+      "felt": 5,
       "cdi": 2,
       "mmi": null,
       "significance": 401,
@@ -15290,7 +15290,35 @@
       "stationCount": 60,
       "azimuthalGap": 48,
       "rmsSeconds": 0.6,
-      "qualityCheckedAt": "2026-12-26T09:46:47.254Z"
+      "qualityCheckedAt": "2026-12-26T17:38:07.985Z"
+    },
+    {
+      "id": "us7000u8nl",
+      "magnitude": 5,
+      "magnitudeType": "mb",
+      "place": "77 km WNW of Diego de Almagro, Chile",
+      "timeUtc": "2026-12-26T14:57:32.650Z",
+      "dateKst": "2026-12-26",
+      "timeKst": "23:57:32",
+      "updatedUtc": "2026-12-26T15:55:10.757Z",
+      "longitude": -70.8028,
+      "latitude": -26.248,
+      "depthKm": 34.676,
+      "status": "reviewed",
+      "tsunami": false,
+      "alert": null,
+      "felt": 2,
+      "cdi": 3.4,
+      "mmi": null,
+      "significance": 385,
+      "network": "us",
+      "code": "7000u8nl",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8nl",
+      "detailUrl": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8nl&format=geojson",
+      "stationCount": 48,
+      "azimuthalGap": 138,
+      "rmsSeconds": 0.87,
+      "qualityCheckedAt": "2026-12-26T17:38:07.996Z"
     }
   ]
 }
