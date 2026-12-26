@@ -840,12 +840,15 @@
     {
       "dateKst": "2026-12-27",
       "state": "provisional",
-      "count": 0,
-      "maxMagnitude": null,
-      "averageMagnitude": null,
-      "medianMagnitude": null,
-      "medianDepthKm": null,
-      "eventIds": []
+      "count": 2,
+      "maxMagnitude": 5.5,
+      "averageMagnitude": 5.4,
+      "medianMagnitude": 5.4,
+      "medianDepthKm": 378,
+      "eventIds": [
+        "us7000u8pf",
+        "us7000u8pv"
+      ]
     }
   ]
 }

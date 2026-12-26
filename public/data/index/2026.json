@@ -192932,6 +192932,36 @@
       "tsunami": false,
       "updatedUtc": "2026-12-26T15:55:10.757Z",
       "month": "2026-12"
+    },
+    {
+      "id": "us7000u8pf",
+      "dateKst": "2026-12-27",
+      "timeUtc": "2026-12-26T21:08:37.510Z",
+      "magnitude": 5.5,
+      "magnitudeType": "mww",
+      "place": "190 km SSE of Baubau, Indonesia",
+      "depthKm": 639.433,
+      "longitude": 123.4662,
+      "latitude": -6.9537,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-26T21:25:28.433Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u8pv",
+      "dateKst": "2026-12-27",
+      "timeUtc": "2026-12-26T21:29:20.884Z",
+      "magnitude": 5.3,
+      "magnitudeType": "mb",
+      "place": "South Sandwich Islands region",
+      "depthKm": 116.606,
+      "longitude": -25.5328,
+      "latitude": -58.7072,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-26T21:40:32.040Z",
+      "month": "2026-12"
     }
   ]
 }
