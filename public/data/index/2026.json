@@ -192946,7 +192946,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-27T12:59:43.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u8pv",
@@ -193086,7 +193089,7 @@
       "latitude": -19.471,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-27T11:11:10.587Z",
+      "updatedUtc": "2026-12-27T14:52:06.092Z",
       "month": "2026-12"
     },
     {
@@ -193102,7 +193105,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-27T06:10:20.489Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u8ry",
@@ -193135,7 +193141,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-27T08:14:40.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u8s7",
@@ -193150,7 +193159,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-27T08:25:59.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u8sg",
@@ -193165,7 +193177,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-27T09:01:03.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u8t8",
@@ -193180,7 +193195,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-27T12:34:07.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u8tg",
@@ -193195,7 +193213,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-27T12:26:25.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u8tj",
@@ -193210,6 +193231,39 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-27T12:07:26.040Z",
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "us7000u8tp",
+      "dateKst": "2026-12-27",
+      "timeUtc": "2026-12-27T12:29:03.508Z",
+      "magnitude": 4.9,
+      "magnitudeType": "mb",
+      "place": "47 km NNE of Chamba, India",
+      "depthKm": 10,
+      "longitude": 76.3612,
+      "latitude": 32.9329,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-27T17:32:03.788Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u8uh",
+      "dateKst": "2026-12-27",
+      "timeUtc": "2026-12-27T13:59:07.547Z",
+      "magnitude": 4.5,
+      "magnitudeType": "mb",
+      "place": "68 km ESE of Maleyevsk, Kazakhstan",
+      "depthKm": 29.806,
+      "longitude": 85.1826,
+      "latitude": 49.5963,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-27T15:39:10.040Z",
       "month": "2026-12"
     }
   ]
