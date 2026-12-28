@@ -193267,6 +193267,21 @@
       "month": "2026-12"
     },
     {
+      "id": "aka2026zqjibs",
+      "dateKst": "2026-12-28",
+      "timeUtc": "2026-12-27T18:42:52.035Z",
+      "magnitude": 4,
+      "magnitudeType": "ml",
+      "place": "91 km SW of Atka, Alaska",
+      "depthKm": 13,
+      "longitude": -175.087,
+      "latitude": 51.584,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-28T01:45:35.189Z",
+      "month": "2026-12"
+    },
+    {
       "id": "us7000u8wa",
       "dateKst": "2026-12-28",
       "timeUtc": "2026-12-27T20:32:58.193Z",
@@ -193279,7 +193294,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-27T20:54:57.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u8wc",
@@ -193294,7 +193312,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-27T21:35:27.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u8wi",
@@ -193308,7 +193329,7 @@
       "latitude": 35.5881,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-27T22:08:18.040Z",
+      "updatedUtc": "2026-12-28T06:33:23.042Z",
       "month": "2026-12"
     },
     {
@@ -193324,7 +193345,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-27T23:36:33.739Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u8wk",
@@ -193338,7 +193362,7 @@
       "latitude": 12.5296,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-27T23:50:21.559Z",
+      "updatedUtc": "2026-12-28T09:50:16.672Z",
       "month": "2026-12"
     },
     {
@@ -193354,7 +193378,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-27T23:48:29.990Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u8wr",
@@ -193368,7 +193395,7 @@
       "latitude": 35.644,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-28T00:41:25.040Z",
+      "updatedUtc": "2026-12-28T06:13:49.182Z",
       "month": "2026-12"
     },
     {
@@ -193383,7 +193410,7 @@
       "latitude": 36.5095,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-28T00:51:56.040Z",
+      "updatedUtc": "2026-12-28T01:17:29.000Z",
       "month": "2026-12"
     },
     {
@@ -193399,6 +193426,159 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-28T00:25:41.040Z",
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "us7000u8xk",
+      "dateKst": "2026-12-28",
+      "timeUtc": "2026-12-28T00:29:07.949Z",
+      "magnitude": 4.3,
+      "magnitudeType": "mb",
+      "place": "27 km W of Fry, Greece",
+      "depthKm": 10,
+      "longitude": 26.6232,
+      "latitude": 35.4133,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-28T01:57:12.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u8y2",
+      "dateKst": "2026-12-28",
+      "timeUtc": "2026-12-28T01:37:14.901Z",
+      "magnitude": 4.6,
+      "magnitudeType": "mb",
+      "place": "Chagos Archipelago region",
+      "depthKm": 10,
+      "longitude": 68.7262,
+      "latitude": -5.3502,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-28T02:05:36.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u8y8",
+      "dateKst": "2026-12-28",
+      "timeUtc": "2026-12-28T02:10:39.402Z",
+      "magnitude": 4.6,
+      "magnitudeType": "mww",
+      "place": "24 km WSW of Apongo, Peru",
+      "depthKm": 84.579,
+      "longitude": -74.1448,
+      "latitude": -14.0998,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-28T02:38:31.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u8yc",
+      "dateKst": "2026-12-28",
+      "timeUtc": "2026-12-28T02:19:11.186Z",
+      "magnitude": 4.3,
+      "magnitudeType": "mb",
+      "place": "171 km SSE of Vilyuchinsk, Russia",
+      "depthKm": 10,
+      "longitude": 159.7549,
+      "latitude": 51.6279,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-28T03:18:15.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u8yg",
+      "dateKst": "2026-12-28",
+      "timeUtc": "2026-12-28T02:49:57.992Z",
+      "magnitude": 4.4,
+      "magnitudeType": "mb",
+      "place": "86 km W of San Antonio de los Cobres, Argentina",
+      "depthKm": 174.254,
+      "longitude": -67.1706,
+      "latitude": -24.2844,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-28T04:11:00.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u8yx",
+      "dateKst": "2026-12-28",
+      "timeUtc": "2026-12-28T06:09:05.894Z",
+      "magnitude": 4.4,
+      "magnitudeType": "mb",
+      "place": "104 km SW of Puerto Cortés, Costa Rica",
+      "depthKm": 10,
+      "longitude": -84.2061,
+      "latitude": 8.2981,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-28T09:51:07.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u8z1",
+      "dateKst": "2026-12-28",
+      "timeUtc": "2026-12-28T07:08:44.591Z",
+      "magnitude": 5.6,
+      "magnitudeType": "mww",
+      "place": "295 km E of Levuka, Fiji",
+      "depthKm": 618.708,
+      "longitude": -177.8961,
+      "latitude": -17.9939,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-28T09:14:05.698Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u8z2",
+      "dateKst": "2026-12-28",
+      "timeUtc": "2026-12-28T07:21:05.135Z",
+      "magnitude": 4.5,
+      "magnitudeType": "mwr",
+      "place": "27 km NNW of Coquimbo, Chile",
+      "depthKm": 50.372,
+      "longitude": -71.4942,
+      "latitude": -29.7404,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-28T08:17:43.772Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u8zh",
+      "dateKst": "2026-12-28",
+      "timeUtc": "2026-12-28T08:44:07.909Z",
+      "magnitude": 4.4,
+      "magnitudeType": "mb",
+      "place": "122 km E of Kokopo, Papua New Guinea",
+      "depthKm": 130.149,
+      "longitude": 153.3747,
+      "latitude": -4.3142,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-28T10:14:29.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u8zv",
+      "dateKst": "2026-12-28",
+      "timeUtc": "2026-12-28T10:27:14.919Z",
+      "magnitude": 5,
+      "magnitudeType": "mb",
+      "place": "37 km WNW of Fry, Greece",
+      "depthKm": 10,
+      "longitude": 26.5551,
+      "latitude": 35.572,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-28T10:46:55.040Z",
       "month": "2026-12"
     }
   ]
