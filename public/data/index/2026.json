@@ -193752,11 +193752,8 @@
       "latitude": 12.8949,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-28T21:53:25.755Z",
-      "month": "2026-12",
-      "stationCount": null,
-      "azimuthalGap": null,
-      "rmsSeconds": null
+      "updatedUtc": "2026-12-29T10:16:54.631Z",
+      "month": "2026-12"
     },
     {
       "id": "us7000u92r",
@@ -193771,7 +193768,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-28T22:38:43.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u933",
@@ -193786,7 +193786,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-29T00:28:11.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u93a",
@@ -193801,7 +193804,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-29T01:25:26.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u94w",
@@ -193816,6 +193822,99 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-29T05:02:55.040Z",
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "us7000u95x",
+      "dateKst": "2026-12-29",
+      "timeUtc": "2026-12-29T07:33:25.127Z",
+      "magnitude": 4.4,
+      "magnitudeType": "mb",
+      "place": "12 km ESE of Puente Alto, Chile",
+      "depthKm": 104.349,
+      "longitude": -70.4546,
+      "latitude": -33.6588,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-29T16:08:40.063Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u96g",
+      "dateKst": "2026-12-29",
+      "timeUtc": "2026-12-29T08:50:21.234Z",
+      "magnitude": 4.6,
+      "magnitudeType": "mb",
+      "place": "6 km NNW of Cepitá, Colombia",
+      "depthKm": 142.952,
+      "longitude": -72.9947,
+      "latitude": 6.8046,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-29T11:56:48.808Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u96k",
+      "dateKst": "2026-12-29",
+      "timeUtc": "2026-12-29T08:59:11.106Z",
+      "magnitude": 4.6,
+      "magnitudeType": "mb",
+      "place": "167 km SSW of Severo-Kuril’sk, Russia",
+      "depthKm": 35,
+      "longitude": 155.5883,
+      "latitude": 49.2113,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-29T09:31:40.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u97g",
+      "dateKst": "2026-12-29",
+      "timeUtc": "2026-12-29T13:17:41.976Z",
+      "magnitude": 5.3,
+      "magnitudeType": "mww",
+      "place": "48 km E of ‘Ohonua, Tonga",
+      "depthKm": 10,
+      "longitude": -174.4942,
+      "latitude": -21.3759,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-29T13:38:51.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u97r",
+      "dateKst": "2026-12-30",
+      "timeUtc": "2026-12-29T15:00:03.655Z",
+      "magnitude": 4.3,
+      "magnitudeType": "mb",
+      "place": "42 km SSE of Shikotan, Russia",
+      "depthKm": 82.313,
+      "longitude": 146.8711,
+      "latitude": 43.428,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-29T16:37:59.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u97x",
+      "dateKst": "2026-12-30",
+      "timeUtc": "2026-12-29T16:03:36.896Z",
+      "magnitude": 4.5,
+      "magnitudeType": "mb",
+      "place": "Bonin Islands, Japan region",
+      "depthKm": 10,
+      "longitude": 142.87,
+      "latitude": 27.4162,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-29T16:53:12.040Z",
       "month": "2026-12"
     }
   ]
