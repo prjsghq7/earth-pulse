@@ -193699,7 +193699,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-28T18:00:04.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u91t",
@@ -193714,7 +193717,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-28T19:30:44.729Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u921",
@@ -193729,7 +193735,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-28T19:43:45.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u928",
@@ -193744,6 +193753,69 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-28T21:53:25.755Z",
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "us7000u92r",
+      "dateKst": "2026-12-29",
+      "timeUtc": "2026-12-28T21:42:14.206Z",
+      "magnitude": 4.2,
+      "magnitudeType": "mb",
+      "place": "29 km SE of Jurm, Afghanistan",
+      "depthKm": 198.71,
+      "longitude": 71.0243,
+      "latitude": 36.6422,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-28T22:38:43.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u933",
+      "dateKst": "2026-12-29",
+      "timeUtc": "2026-12-29T00:05:24.449Z",
+      "magnitude": 4.2,
+      "magnitudeType": "mb",
+      "place": "25 km SE of Khorugh, Tajikistan",
+      "depthKm": 126.696,
+      "longitude": 71.7786,
+      "latitude": 37.3475,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-29T00:28:11.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u93a",
+      "dateKst": "2026-12-29",
+      "timeUtc": "2026-12-29T01:08:14.392Z",
+      "magnitude": 4.7,
+      "magnitudeType": "mb",
+      "place": "Southwest Indian Ridge",
+      "depthKm": 10,
+      "longitude": 58.3322,
+      "latitude": -31.2929,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-29T01:25:26.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u94w",
+      "dateKst": "2026-12-29",
+      "timeUtc": "2026-12-29T04:46:17.367Z",
+      "magnitude": 5,
+      "magnitudeType": "mb",
+      "place": "southern Mid-Atlantic Ridge",
+      "depthKm": 10,
+      "longitude": -13.7961,
+      "latitude": -14.2084,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-29T05:02:55.040Z",
       "month": "2026-12"
     }
   ]
