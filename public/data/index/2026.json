@@ -193900,7 +193900,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-29T16:37:59.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u97x",
@@ -193915,6 +193918,39 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-29T16:53:12.040Z",
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "us7000u983",
+      "dateKst": "2026-12-30",
+      "timeUtc": "2026-12-29T17:01:53.715Z",
+      "magnitude": 5,
+      "magnitudeType": "mb",
+      "place": "103 km W of Lata, Solomon Islands",
+      "depthKm": 77.242,
+      "longitude": 164.8563,
+      "latitude": -10.6589,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-29T17:22:11.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u98q",
+      "dateKst": "2026-12-30",
+      "timeUtc": "2026-12-29T19:21:33.938Z",
+      "magnitude": 4.3,
+      "magnitudeType": "mb",
+      "place": "south of the Fiji Islands",
+      "depthKm": 424.851,
+      "longitude": -179.0639,
+      "latitude": -24.9924,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-29T20:01:50.040Z",
       "month": "2026-12"
     }
   ]
