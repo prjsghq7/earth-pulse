@@ -193906,6 +193906,21 @@
       "rmsSeconds": null
     },
     {
+      "id": "us7000u97s",
+      "dateKst": "2026-12-30",
+      "timeUtc": "2026-12-29T15:09:39.049Z",
+      "magnitude": 4.2,
+      "magnitudeType": "mb",
+      "place": "68 km NNE of Calama, Chile",
+      "depthKm": 123.222,
+      "longitude": -68.772,
+      "latitude": -21.857,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-30T15:08:49.040Z",
+      "month": "2026-12"
+    },
+    {
       "id": "us7000u97x",
       "dateKst": "2026-12-30",
       "timeUtc": "2026-12-29T16:03:36.896Z",
@@ -193922,6 +193937,21 @@
       "stationCount": null,
       "azimuthalGap": null,
       "rmsSeconds": null
+    },
+    {
+      "id": "us7000u984",
+      "dateKst": "2026-12-30",
+      "timeUtc": "2026-12-29T16:59:05.709Z",
+      "magnitude": 4.5,
+      "magnitudeType": "mb",
+      "place": "Bonin Islands, Japan region",
+      "depthKm": 20.068,
+      "longitude": 142.8073,
+      "latitude": 27.3816,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-30T15:42:08.040Z",
+      "month": "2026-12"
     },
     {
       "id": "us7000u983",
@@ -194008,7 +194038,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-30T08:16:24.034Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u9an",
@@ -194059,7 +194092,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-30T08:08:37.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u9c7",
@@ -194074,7 +194110,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-30T10:57:02.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u9cf",
@@ -194089,7 +194128,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-30T11:14:12.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u9d2",
@@ -194103,7 +194145,157 @@
       "latitude": -23.9806,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-30T14:00:52.756Z",
+      "updatedUtc": "2026-12-30T18:59:22.239Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u9d9",
+      "dateKst": "2026-12-30",
+      "timeUtc": "2026-12-30T14:11:07.320Z",
+      "magnitude": 4.6,
+      "magnitudeType": "mb",
+      "place": "11 km N of Cortes, Philippines",
+      "depthKm": 78.414,
+      "longitude": 126.1867,
+      "latitude": 9.3879,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-30T21:23:51.684Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u9da",
+      "dateKst": "2026-12-30",
+      "timeUtc": "2026-12-30T14:17:10.809Z",
+      "magnitude": 4.3,
+      "magnitudeType": "mb",
+      "place": "37 km ESE of Khorugh, Tajikistan",
+      "depthKm": 134.629,
+      "longitude": 71.94,
+      "latitude": 37.3451,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-30T15:21:54.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u9df",
+      "dateKst": "2026-12-31",
+      "timeUtc": "2026-12-30T15:26:58.186Z",
+      "magnitude": 4.6,
+      "magnitudeType": "mb",
+      "place": "28 km S of Palaióchora, Greece",
+      "depthKm": 52.553,
+      "longitude": 23.6644,
+      "latitude": 34.9781,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-30T15:53:04.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u9dy",
+      "dateKst": "2026-12-31",
+      "timeUtc": "2026-12-30T17:17:56.266Z",
+      "magnitude": 4.4,
+      "magnitudeType": "mb",
+      "place": "70 km ENE of San Pedro de Atacama, Chile",
+      "depthKm": 163.865,
+      "longitude": -67.6064,
+      "latitude": -22.6002,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-30T17:47:43.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u9ec",
+      "dateKst": "2026-12-31",
+      "timeUtc": "2026-12-30T18:23:02.959Z",
+      "magnitude": 4.8,
+      "magnitudeType": "mb",
+      "place": "232 km ENE of Neiafu, Tonga",
+      "depthKm": 10,
+      "longitude": -172.0961,
+      "latitude": -17.577,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-30T19:10:51.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u9ey",
+      "dateKst": "2026-12-31",
+      "timeUtc": "2026-12-30T19:56:50.098Z",
+      "magnitude": 5.1,
+      "magnitudeType": "mb",
+      "place": "South Indian Ocean",
+      "depthKm": 10,
+      "longitude": 88.2862,
+      "latitude": -12.6749,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-30T20:15:14.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u9f6",
+      "dateKst": "2026-12-31",
+      "timeUtc": "2026-12-30T20:25:18.091Z",
+      "magnitude": 5.4,
+      "magnitudeType": "mww",
+      "place": "62 km NNE of Hihifo, Tonga",
+      "depthKm": 105.919,
+      "longitude": -173.6792,
+      "latitude": -15.3972,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-30T22:30:49.532Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u9fb",
+      "dateKst": "2026-12-31",
+      "timeUtc": "2026-12-30T20:41:46.170Z",
+      "magnitude": 4.5,
+      "magnitudeType": "mb",
+      "place": "5 km N of Ahuehuepan, Mexico",
+      "depthKm": 72.831,
+      "longitude": -99.496,
+      "latitude": 18.0594,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-30T22:19:38.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u9fv",
+      "dateKst": "2026-12-31",
+      "timeUtc": "2026-12-30T21:24:59.949Z",
+      "magnitude": 4.6,
+      "magnitudeType": "mb",
+      "place": "central Mid-Atlantic Ridge",
+      "depthKm": 10,
+      "longitude": -18.1903,
+      "latitude": -0.1716,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-30T21:53:50.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u9fs",
+      "dateKst": "2026-12-31",
+      "timeUtc": "2026-12-30T21:28:06.345Z",
+      "magnitude": 4,
+      "magnitudeType": "mb",
+      "place": "110 km NE of Bāfq, Iran",
+      "depthKm": 10,
+      "longitude": 56.0779,
+      "latitude": 32.418,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-30T22:25:26.040Z",
       "month": "2026-12"
     }
   ]

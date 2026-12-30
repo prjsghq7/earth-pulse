@@ -928,15 +928,17 @@
     },
     {
       "dateKst": "2026-12-30",
-      "state": "provisional",
-      "count": 13,
+      "state": "final",
+      "count": 17,
       "maxMagnitude": 6,
-      "averageMagnitude": 4.7,
+      "averageMagnitude": 4.63,
       "medianMagnitude": 4.5,
-      "medianDepthKm": 10.3,
+      "medianDepthKm": 73.4,
       "eventIds": [
         "us7000u97r",
+        "us7000u97s",
         "us7000u97x",
+        "us7000u984",
         "us7000u983",
         "us7000u98q",
         "us7000u99p",
@@ -947,7 +949,28 @@
         "us7000u9bj",
         "us7000u9c7",
         "us7000u9cf",
-        "us7000u9d2"
+        "us7000u9d2",
+        "us7000u9d9",
+        "us7000u9da"
+      ]
+    },
+    {
+      "dateKst": "2026-12-31",
+      "state": "provisional",
+      "count": 8,
+      "maxMagnitude": 5.4,
+      "averageMagnitude": 4.67,
+      "medianMagnitude": 4.6,
+      "medianDepthKm": 31.3,
+      "eventIds": [
+        "us7000u9df",
+        "us7000u9dy",
+        "us7000u9ec",
+        "us7000u9ey",
+        "us7000u9f6",
+        "us7000u9fb",
+        "us7000u9fv",
+        "us7000u9fs"
       ]
     }
   ]
