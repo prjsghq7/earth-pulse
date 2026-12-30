@@ -929,10 +929,10 @@
     {
       "dateKst": "2026-12-30",
       "state": "provisional",
-      "count": 9,
-      "maxMagnitude": 5.1,
-      "averageMagnitude": 4.73,
-      "medianMagnitude": 4.9,
+      "count": 13,
+      "maxMagnitude": 6,
+      "averageMagnitude": 4.7,
+      "medianMagnitude": 4.5,
       "medianDepthKm": 10.3,
       "eventIds": [
         "us7000u97r",
@@ -943,7 +943,11 @@
         "us7000u99t",
         "us7000u9ah",
         "us7000u9an",
-        "us7000u9ay"
+        "us7000u9ay",
+        "us7000u9bj",
+        "us7000u9c7",
+        "us7000u9cf",
+        "us7000u9d2"
       ]
     }
   ]

@@ -193972,7 +193972,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-29T23:47:59.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u99t",
@@ -193987,7 +193990,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-29T23:39:56.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u9ah",
@@ -194001,7 +194007,7 @@
       "latitude": 40.7188,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-30T02:27:32.040Z",
+      "updatedUtc": "2026-12-30T08:16:24.034Z",
       "month": "2026-12"
     },
     {
@@ -194017,7 +194023,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-30T04:06:56.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u9ay",
@@ -194032,6 +194041,69 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-30T04:38:40.040Z",
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "us7000u9bj",
+      "dateKst": "2026-12-30",
+      "timeUtc": "2026-12-30T06:25:43.532Z",
+      "magnitude": 4.2,
+      "magnitudeType": "mb",
+      "place": "28 km WNW of Fry, Greece",
+      "depthKm": 10,
+      "longitude": 26.6123,
+      "latitude": 35.4684,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-30T08:08:37.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u9c7",
+      "dateKst": "2026-12-30",
+      "timeUtc": "2026-12-30T09:29:53.830Z",
+      "magnitude": 4.1,
+      "magnitudeType": "mb",
+      "place": "Kermadec Islands region",
+      "depthKm": 448.679,
+      "longitude": 179.3274,
+      "latitude": -31.6097,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-30T10:57:02.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u9cf",
+      "dateKst": "2026-12-30",
+      "timeUtc": "2026-12-30T10:22:08.174Z",
+      "magnitude": 4.2,
+      "magnitudeType": "mb",
+      "place": "3 km ENE of Shëngjin, Albania",
+      "depthKm": 10,
+      "longitude": 19.6341,
+      "latitude": 41.8311,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-30T11:14:12.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u9d2",
+      "dateKst": "2026-12-30",
+      "timeUtc": "2026-12-30T13:08:41.538Z",
+      "magnitude": 6,
+      "magnitudeType": "mww",
+      "place": "50 km WNW of San Antonio de los Cobres, Argentina",
+      "depthKm": 186.875,
+      "longitude": -66.7402,
+      "latitude": -23.9806,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-30T14:00:52.756Z",
       "month": "2026-12"
     }
   ]
