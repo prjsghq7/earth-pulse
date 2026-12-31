@@ -17484,7 +17484,7 @@
       "timeUtc": "2026-12-30T20:25:18.091Z",
       "dateKst": "2026-12-31",
       "timeKst": "05:25:18",
-      "updatedUtc": "2026-12-30T22:30:49.532Z",
+      "updatedUtc": "2026-12-31T20:32:31.625Z",
       "longitude": -173.6792,
       "latitude": -15.3972,
       "depthKm": 105.919,
@@ -17502,7 +17502,7 @@
       "stationCount": 63,
       "azimuthalGap": 54,
       "rmsSeconds": 0.86,
-      "qualityCheckedAt": "2026-12-30T23:36:00.000Z"
+      "qualityCheckedAt": "2026-12-31T21:20:40.640Z"
     },
     {
       "id": "us7000u9fb",

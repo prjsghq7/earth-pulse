@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "month": "2027-01",
+  "timezone": "Asia/Seoul",
+  "minMagnitude": 4,
+  "records": [
+    {
+      "dateKst": "2027-01-01",
+      "state": "provisional",
+      "count": 0,
+      "maxMagnitude": null,
+      "averageMagnitude": null,
+      "medianMagnitude": null,
+      "medianDepthKm": null,
+      "eventIds": []
+    }
+  ]
+}

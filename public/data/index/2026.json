@@ -194262,11 +194262,8 @@
       "latitude": -15.3972,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-30T22:30:49.532Z",
-      "month": "2026-12",
-      "stationCount": null,
-      "azimuthalGap": null,
-      "rmsSeconds": null
+      "updatedUtc": "2026-12-31T20:32:31.625Z",
+      "month": "2026-12"
     },
     {
       "id": "us7000u9fb",
@@ -194281,7 +194278,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-31T08:23:26.296Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u9fv",
@@ -194386,7 +194386,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-31T13:39:12.970Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u9jb",
@@ -194401,7 +194404,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-31T06:53:19.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u9jm",
@@ -194416,7 +194422,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-31T06:41:43.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u9k0",
@@ -194431,7 +194440,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-31T07:10:43.944Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u9ke",
@@ -194446,7 +194458,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-31T08:11:40.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u9kz",
@@ -194461,7 +194476,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-31T11:57:00.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u9l8",
@@ -194476,7 +194494,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-31T13:20:31.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     }
   ]
 }
