@@ -194280,7 +194280,7 @@
       "latitude": 18.0594,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-31T01:40:36.763Z",
+      "updatedUtc": "2026-12-31T08:23:26.296Z",
       "month": "2026-12"
     },
     {
@@ -194332,7 +194332,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-31T03:00:45.651Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u9hn",
@@ -194347,7 +194350,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-31T02:29:50.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u9hu",
@@ -194362,7 +194368,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-31T02:33:41.040Z",
-      "month": "2026-12"
+      "month": "2026-12",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u9hv",
@@ -194376,7 +194385,97 @@
       "latitude": -9.4194,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2026-12-31T05:36:28.143Z",
+      "updatedUtc": "2026-12-31T13:39:12.970Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u9jb",
+      "dateKst": "2026-12-31",
+      "timeUtc": "2026-12-31T04:49:38.826Z",
+      "magnitude": 4.6,
+      "magnitudeType": "mb",
+      "place": "15 km SSW of Methóni, Greece",
+      "depthKm": 10,
+      "longitude": 21.6329,
+      "latitude": 36.693,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-31T06:53:19.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u9jm",
+      "dateKst": "2026-12-31",
+      "timeUtc": "2026-12-31T06:05:34.897Z",
+      "magnitude": 4.3,
+      "magnitudeType": "mb",
+      "place": "7 km ENE of Palaiá Epídavros, Greece",
+      "depthKm": 121.73,
+      "longitude": 23.2284,
+      "latitude": 37.6731,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-31T06:41:43.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u9k0",
+      "dateKst": "2026-12-31",
+      "timeUtc": "2026-12-31T06:44:19.787Z",
+      "magnitude": 4.7,
+      "magnitudeType": "mb",
+      "place": "23 km ESE of Flor de Cacao, Mexico",
+      "depthKm": 10,
+      "longitude": -90.2528,
+      "latitude": 16.0463,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-31T07:10:43.944Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u9ke",
+      "dateKst": "2026-12-31",
+      "timeUtc": "2026-12-31T07:47:42.677Z",
+      "magnitude": 4.3,
+      "magnitudeType": "mb",
+      "place": "127 km NNE of Savannah Bight, Honduras",
+      "depthKm": 10,
+      "longitude": -85.2235,
+      "latitude": 17.4359,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-31T08:11:40.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u9kz",
+      "dateKst": "2026-12-31",
+      "timeUtc": "2026-12-31T11:37:04.620Z",
+      "magnitude": 5.1,
+      "magnitudeType": "mb",
+      "place": "248 km ESE of Biak, Indonesia",
+      "depthKm": 25.572,
+      "longitude": 138.0829,
+      "latitude": -2.1748,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-31T11:57:00.040Z",
+      "month": "2026-12"
+    },
+    {
+      "id": "us7000u9l8",
+      "dateKst": "2026-12-31",
+      "timeUtc": "2026-12-31T13:02:45.928Z",
+      "magnitude": 4.7,
+      "magnitudeType": "mb",
+      "place": "73 km SW of Lixoúri, Greece",
+      "depthKm": 10,
+      "longitude": 19.781,
+      "latitude": 37.7929,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-31T13:20:31.040Z",
       "month": "2026-12"
     }
   ]
