@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "year": "2027",
+  "timezone": "Asia/Seoul",
+  "minMagnitude": 4,
+  "events": [
+    {
+      "id": "us7000u9p8",
+      "dateKst": "2027-01-01",
+      "timeUtc": "2026-12-31T22:47:42.370Z",
+      "magnitude": 4.8,
+      "magnitudeType": "mb",
+      "place": "92 km SSE of Lakatoro, Vanuatu",
+      "depthKm": 72.812,
+      "longitude": 167.8677,
+      "latitude": -16.8127,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2026-12-31T23:15:29.040Z",
+      "month": "2027-01"
+    },
+    {
+      "id": "us7000u9pg",
+      "dateKst": "2027-01-01",
+      "timeUtc": "2026-12-31T23:48:33.061Z",
+      "magnitude": 4.3,
+      "magnitudeType": "mb",
+      "place": "48 km SE of Kastrí, Greece",
+      "depthKm": 10,
+      "longitude": 24.5221,
+      "latitude": 34.5871,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2027-01-01T00:43:02.040Z",
+      "month": "2027-01"
+    }
+  ]
+}
