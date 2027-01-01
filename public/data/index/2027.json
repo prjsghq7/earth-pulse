@@ -5,6 +5,21 @@
   "minMagnitude": 4,
   "events": [
     {
+      "id": "us7000u9rm",
+      "dateKst": "2027-01-01",
+      "timeUtc": "2026-12-31T16:30:59.550Z",
+      "magnitude": 4.1,
+      "magnitudeType": "mb",
+      "place": "Carlsberg Ridge",
+      "depthKm": 10,
+      "longitude": 67.665,
+      "latitude": -2.7367,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2027-01-01T12:39:09.040Z",
+      "month": "2027-01"
+    },
+    {
       "id": "us7000u9p8",
       "dateKst": "2027-01-01",
       "timeUtc": "2026-12-31T22:47:42.370Z",
@@ -17,7 +32,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2026-12-31T23:15:29.040Z",
-      "month": "2027-01"
+      "month": "2027-01",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u9pg",
@@ -32,6 +50,84 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2027-01-01T00:43:02.040Z",
+      "month": "2027-01",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "us7000u9qg",
+      "dateKst": "2027-01-01",
+      "timeUtc": "2027-01-01T06:44:49.406Z",
+      "magnitude": 5.1,
+      "magnitudeType": "mb",
+      "place": "Macquarie Island region",
+      "depthKm": 10,
+      "longitude": 157.412,
+      "latitude": -57.3748,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2027-01-01T07:00:36.040Z",
+      "month": "2027-01"
+    },
+    {
+      "id": "us7000u9qi",
+      "dateKst": "2027-01-01",
+      "timeUtc": "2027-01-01T06:54:15.215Z",
+      "magnitude": 5,
+      "magnitudeType": "mb",
+      "place": "southeast of the Loyalty Islands",
+      "depthKm": 10,
+      "longitude": 172.7618,
+      "latitude": -22.9587,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2027-01-01T07:10:47.040Z",
+      "month": "2027-01"
+    },
+    {
+      "id": "us7000u9qv",
+      "dateKst": "2027-01-01",
+      "timeUtc": "2027-01-01T07:57:01.222Z",
+      "magnitude": 4.5,
+      "magnitudeType": "mb",
+      "place": "297 km ESE of Katobu, Indonesia",
+      "depthKm": 9.654,
+      "longitude": 125.3039,
+      "latitude": -5.5896,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2027-01-01T08:46:52.040Z",
+      "month": "2027-01"
+    },
+    {
+      "id": "us7000u9r0",
+      "dateKst": "2027-01-01",
+      "timeUtc": "2027-01-01T08:11:51.017Z",
+      "magnitude": 4.4,
+      "magnitudeType": "mb",
+      "place": "31 km SW of Methóni, Greece",
+      "depthKm": 10,
+      "longitude": 21.4193,
+      "latitude": 36.6488,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2027-01-01T09:42:14.040Z",
+      "month": "2027-01"
+    },
+    {
+      "id": "us7000u9qy",
+      "dateKst": "2027-01-01",
+      "timeUtc": "2027-01-01T08:21:52.777Z",
+      "magnitude": 4.6,
+      "magnitudeType": "mb",
+      "place": "257 km WNW of Houma, Tonga",
+      "depthKm": 483.218,
+      "longitude": -177.6007,
+      "latitude": -20.3165,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2027-01-01T08:37:45.040Z",
       "month": "2027-01"
     }
   ]

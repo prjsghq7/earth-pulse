@@ -6,16 +6,32 @@
   "records": [
     {
       "dateKst": "2027-01-01",
-      "state": "provisional",
-      "count": 2,
-      "maxMagnitude": 4.8,
-      "averageMagnitude": 4.55,
+      "state": "final",
+      "count": 8,
+      "maxMagnitude": 5.1,
+      "averageMagnitude": 4.6,
       "medianMagnitude": 4.55,
-      "medianDepthKm": 41.4,
+      "medianDepthKm": 10,
       "eventIds": [
+        "us7000u9rm",
         "us7000u9p8",
-        "us7000u9pg"
+        "us7000u9pg",
+        "us7000u9qg",
+        "us7000u9qi",
+        "us7000u9qv",
+        "us7000u9r0",
+        "us7000u9qy"
       ]
+    },
+    {
+      "dateKst": "2027-01-02",
+      "state": "provisional",
+      "count": 0,
+      "maxMagnitude": null,
+      "averageMagnitude": null,
+      "medianMagnitude": null,
+      "medianDepthKm": null,
+      "eventIds": []
     }
   ]
 }
