@@ -26,12 +26,22 @@
     {
       "dateKst": "2027-01-02",
       "state": "provisional",
-      "count": 0,
-      "maxMagnitude": null,
-      "averageMagnitude": null,
-      "medianMagnitude": null,
-      "medianDepthKm": null,
-      "eventIds": []
+      "count": 9,
+      "maxMagnitude": 5.4,
+      "averageMagnitude": 4.61,
+      "medianMagnitude": 4.5,
+      "medianDepthKm": 48.9,
+      "eventIds": [
+        "us7000u9si",
+        "us7000u9sx",
+        "pr2027001000",
+        "us7000u9sy",
+        "us7000u9t0",
+        "us7000u9t3",
+        "us7000u9t8",
+        "us7000u9td",
+        "us7000u9tn"
+      ]
     }
   ]
 }
