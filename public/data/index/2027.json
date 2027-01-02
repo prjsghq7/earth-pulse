@@ -196,11 +196,8 @@
       "latitude": -36.5458,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2027-01-01T20:29:42.351Z",
-      "month": "2027-01",
-      "stationCount": null,
-      "azimuthalGap": null,
-      "rmsSeconds": null
+      "updatedUtc": "2027-01-02T06:09:19.259Z",
+      "month": "2027-01"
     },
     {
       "id": "us7000u9t0",
@@ -232,11 +229,8 @@
       "latitude": 24.1207,
       "status": "reviewed",
       "tsunami": false,
-      "updatedUtc": "2027-01-01T21:00:36.040Z",
-      "month": "2027-01",
-      "stationCount": null,
-      "azimuthalGap": null,
-      "rmsSeconds": null
+      "updatedUtc": "2027-01-02T11:16:20.621Z",
+      "month": "2027-01"
     },
     {
       "id": "us7000u9t8",
@@ -287,7 +281,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2027-01-02T00:50:35.125Z",
-      "month": "2027-01"
+      "month": "2027-01",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u9tz",
@@ -302,7 +299,10 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2027-01-02T00:24:20.040Z",
-      "month": "2027-01"
+      "month": "2027-01",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
     },
     {
       "id": "us7000u9uc",
@@ -317,6 +317,99 @@
       "status": "reviewed",
       "tsunami": false,
       "updatedUtc": "2027-01-02T04:53:48.040Z",
+      "month": "2027-01",
+      "stationCount": null,
+      "azimuthalGap": null,
+      "rmsSeconds": null
+    },
+    {
+      "id": "us7000u9ue",
+      "dateKst": "2027-01-02",
+      "timeUtc": "2027-01-02T05:03:53.849Z",
+      "magnitude": 4.6,
+      "magnitudeType": "mb",
+      "place": "203 km S of Burica, Panama",
+      "depthKm": 10,
+      "longitude": -82.7056,
+      "latitude": 6.1973,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2027-01-02T07:23:32.040Z",
+      "month": "2027-01"
+    },
+    {
+      "id": "us7000u9uw",
+      "dateKst": "2027-01-02",
+      "timeUtc": "2027-01-02T07:41:26.707Z",
+      "magnitude": 4.1,
+      "magnitudeType": "mb",
+      "place": "6 km NE of Salisbury, Dominica",
+      "depthKm": 146.105,
+      "longitude": -61.3897,
+      "latitude": 15.4681,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2027-01-02T09:49:43.040Z",
+      "month": "2027-01"
+    },
+    {
+      "id": "us7000u9ux",
+      "dateKst": "2027-01-02",
+      "timeUtc": "2027-01-02T08:02:35.124Z",
+      "magnitude": 4.1,
+      "magnitudeType": "mb",
+      "place": "153 km SSE of Shima, Japan",
+      "depthKm": 336.051,
+      "longitude": 137.7308,
+      "latitude": 33.1751,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2027-01-02T08:21:32.040Z",
+      "month": "2027-01"
+    },
+    {
+      "id": "us7000u9v2",
+      "dateKst": "2027-01-02",
+      "timeUtc": "2027-01-02T08:48:07.479Z",
+      "magnitude": 4.6,
+      "magnitudeType": "mb",
+      "place": "Southwest Indian Ridge",
+      "depthKm": 10,
+      "longitude": 58.4647,
+      "latitude": -31.1345,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2027-01-02T09:06:42.040Z",
+      "month": "2027-01"
+    },
+    {
+      "id": "us7000u9v9",
+      "dateKst": "2027-01-02",
+      "timeUtc": "2027-01-02T08:50:52.222Z",
+      "magnitude": 4.6,
+      "magnitudeType": "mb",
+      "place": "Southwest Indian Ridge",
+      "depthKm": 10,
+      "longitude": 58.4873,
+      "latitude": -31.1721,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2027-01-02T09:29:49.040Z",
+      "month": "2027-01"
+    },
+    {
+      "id": "us7000u9v6",
+      "dateKst": "2027-01-02",
+      "timeUtc": "2027-01-02T08:59:41.927Z",
+      "magnitude": 4.9,
+      "magnitudeType": "mb",
+      "place": "13 km W of Pataypampa, Peru",
+      "depthKm": 94.134,
+      "longitude": -72.7933,
+      "latitude": -14.1954,
+      "status": "reviewed",
+      "tsunami": false,
+      "updatedUtc": "2027-01-02T09:30:24.307Z",
       "month": "2027-01"
     }
   ]

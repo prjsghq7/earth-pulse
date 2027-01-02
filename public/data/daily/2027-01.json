@@ -26,10 +26,10 @@
     {
       "dateKst": "2027-01-02",
       "state": "provisional",
-      "count": 11,
+      "count": 17,
       "maxMagnitude": 5.4,
-      "averageMagnitude": 4.68,
-      "medianMagnitude": 4.5,
+      "averageMagnitude": 4.61,
+      "medianMagnitude": 4.6,
       "medianDepthKm": 42.3,
       "eventIds": [
         "us7000u9si",
@@ -42,7 +42,13 @@
         "us7000u9td",
         "us7000u9tn",
         "us7000u9tz",
-        "us7000u9uc"
+        "us7000u9uc",
+        "us7000u9ue",
+        "us7000u9uw",
+        "us7000u9ux",
+        "us7000u9v2",
+        "us7000u9v9",
+        "us7000u9v6"
       ]
     }
   ]

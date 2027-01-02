@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2027-01-02T05:56:20.761Z",
-  "generatedAt": "2027-01-02T05:56:20.761Z",
+  "dataVersion": "2027-01-02T13:30:40.755Z",
+  "generatedAt": "2027-01-02T13:30:40.755Z",
   "files": [
     {
       "path": "backfill-status.json",
@@ -9155,8 +9155,8 @@
     },
     {
       "path": "daily/2027-01.json",
-      "sha256": "ed699ba052711d76a19cbbe2ef89f27b6ca48094c9f1276623988013cb72043c",
-      "bytes": 1002,
+      "sha256": "a80cd1651192d13a7d59b0e458dc0dd26b83bf9bd0fcca451d0fa042075ce900",
+      "bytes": 1134,
       "recordCount": 2
     },
     {
@@ -18305,9 +18305,9 @@
     },
     {
       "path": "events/2027-01.json",
-      "sha256": "7a93366623ebb609596beb8971d141c725a35f113dd1deecfd2358468c89c8e3",
-      "bytes": 17041,
-      "recordCount": 19
+      "sha256": "08fff563462ab7efb5809ad3a0e765edf027a69853acecbf18e36ed9e9706db6",
+      "bytes": 22368,
+      "recordCount": 25
     },
     {
       "path": "index/1900.json",
@@ -19073,13 +19073,13 @@
     },
     {
       "path": "index/2027.json",
-      "sha256": "500555555f09bc63990c5aa20ebb92e10bedeae61f9409dc9661e2737f986a2e",
-      "bytes": 8882,
-      "recordCount": 19
+      "sha256": "82128df3e6f852ae4cf3d5a2e57a7653b578955bcf44ad9be7bb87148201f539",
+      "bytes": 11465,
+      "recordCount": 25
     },
     {
       "path": "status.json",
-      "sha256": "65e8c85f6e1c806a5188257d67aaae34ba886e73a955bb181c22b21a75eae92b",
+      "sha256": "985b8db813eba3790662d74fc0d7b2b9b27382a39bb7892333c55f6ee7484aaf",
       "bytes": 804,
       "recordCount": 1
     }
